@@ -31,6 +31,41 @@
     }
   });
 
+  // Live counters: shown value = 1000 + real count stored on abacus.jasoncameron.dev
+  const COUNTER_API = "https://abacus.jasoncameron.dev";
+  const COUNTER_NS = "k7f9e0ecaf291";
+  const COUNTER_BASE = 1000;
+
+  const showCount = (key, value) => {
+    if (typeof value !== "number") return;
+    document.querySelectorAll(`[data-counter="${key}"]`).forEach((node) => {
+      node.textContent = (COUNTER_BASE + value).toLocaleString("en-US");
+    });
+  };
+
+  const counterCall = (action, key) =>
+    fetch(`${COUNTER_API}/${action}/${COUNTER_NS}/${key}`, { keepalive: true })
+      .then((res) => res.json())
+      .then((data) => (typeof data.value === "number" ? data.value : 0))
+      .catch(() => null);
+
+  // Count a visit once per browser session so refreshing doesn't inflate it.
+  let visitAction = "get";
+  try {
+    if (!sessionStorage.getItem("karajaVisited")) {
+      sessionStorage.setItem("karajaVisited", "1");
+      visitAction = "hit";
+    }
+  } catch (e) { visitAction = "hit"; }
+  counterCall(visitAction, "visits").then((v) => showCount("visits", v));
+  counterCall("get", "downloads").then((v) => showCount("downloads", v));
+
+  document.querySelectorAll("[data-demo-link]").forEach((link) => {
+    link.addEventListener("click", () => {
+      counterCall("hit", "downloads").then((v) => showCount("downloads", v));
+    });
+  });
+
   const year = document.getElementById("currentYear");
   if (year) year.textContent = new Date().getFullYear();
 
