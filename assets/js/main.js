@@ -4,7 +4,6 @@
   const config = window.KARAJA_CONFIG || {};
   const demoUrl = (config.demoUrl || "#contact").trim();
   const whatsappNumber = (config.whatsappNumber || "").replace(/\D/g, "");
-  const email = (config.email || "").trim();
   const companyName = config.companyName || "التقنية المرنة لنظم المعلومات";
 
   document.querySelectorAll("[data-demo-link]").forEach((link) => {
@@ -28,19 +27,6 @@
       link.addEventListener("click", (event) => {
         event.preventDefault();
         alert("أضف رقم واتساب الصحيح في الملف assets/js/config.js أولاً.");
-      });
-    }
-  });
-
-  document.querySelectorAll("[data-email-link]").forEach((link) => {
-    if (email && !email.includes("example.com")) {
-      link.href = `mailto:${email}?subject=${encodeURIComponent("استفسار عن KARAJA ERP")}`;
-      link.textContent = `راسلنا بالبريد: ${email}`;
-    } else {
-      link.href = "#contact";
-      link.addEventListener("click", (event) => {
-        event.preventDefault();
-        alert("أضف بريد التواصل الصحيح في الملف assets/js/config.js أولاً.");
       });
     }
   });
