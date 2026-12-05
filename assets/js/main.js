@@ -35,6 +35,7 @@
   document.querySelectorAll("[data-email-link]").forEach((link) => {
     if (email && !email.includes("example.com")) {
       link.href = `mailto:${email}?subject=${encodeURIComponent("استفسار عن KARAJA ERP")}`;
+      link.textContent = `راسلنا بالبريد: ${email}`;
     } else {
       link.href = "#contact";
       link.addEventListener("click", (event) => {
