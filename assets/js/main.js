@@ -147,6 +147,8 @@
     if (ratingCounts) {
       const total = ratingCounts.reduce((a, b) => a + b, 0);
       const sum = ratingCounts.reduce((a, c, i) => a + c * (i + 1), 0);
+      avgEl.hidden = total === 0;
+      avgStarsEl.parentElement.hidden = total === 0;
       if (total > 0) {
         const avg = sum / total;
         avgEl.textContent = avg.toFixed(1);
