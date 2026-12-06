@@ -33,16 +33,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=6">
-  <script defer src="assets/js/config.js?v=6"></script>
-  <script defer src="assets/js/main.js?v=6"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <script defer src="assets/js/config.js?v=7"></script>
+  <script defer src="assets/js/i18n.js?v=7"></script>
+  <script defer src="assets/js/main.js?v=7"></script>
 </head>
 <body>
   <div class="announcement">
     <div class="container announcement-inner">
       <span class="announcement-dot"></span>
-      <span>حلول عملية لإدارة المبيعات والمخزون في منشأتك</span>
-      <a href="#contact">تواصل معنا <span aria-hidden="true">←</span></a>
+      <span data-i18n="announce">حلول عملية لإدارة المبيعات والمخزون في منشأتك</span>
+      <a href="#contact" data-i18n="announceLink">تواصل معنا <span aria-hidden="true">←</span></a>
     </div>
   </div>
 
@@ -56,12 +57,13 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="main-nav" id="mainNav">
-        <a href="#video">شاهد البرنامج</a>
-        <a href="#features">المميزات</a>
-        <a href="#modules">إدارة أعمالك</a>
-        <a href="#why-us">لماذا كراجة؟</a>
-        <a href="#faq">الأسئلة الشائعة</a>
-        <a class="nav-cta" href="#contact">اطلب تجربة</a>
+        <a href="#video" data-i18n="navVideo">شاهد البرنامج</a>
+        <a href="#features" data-i18n="navFeatures">المميزات</a>
+        <a href="#modules" data-i18n="navModules">إدارة أعمالك</a>
+        <a href="#why-us" data-i18n="navWhy">لماذا كراجة؟</a>
+        <a href="#faq" data-i18n="navFaq">الأسئلة الشائعة</a>
+        <a class="nav-cta" href="#contact" data-i18n="navCta">اطلب تجربة</a>
+        <button class="lang-toggle" id="langToggle" type="button" lang="en" aria-label="Switch to English">EN</button>
       </nav>
     </div>
   </header>
@@ -72,28 +74,28 @@
       <div class="hero-glow hero-glow-two"></div>
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="eyebrow"><span class="eyebrow-icon">✦</span> إدارة أكثر ذكاءً. قرارات أوضح.</div>
-          <h1>كل أعمالك في مكان واحد مع <span>KARAJA ERP</span></h1>
-          <p class="hero-lead">نظّم المبيعات والمخزون والمشتريات، وتابع حركة منشأتك من خلال نظام واحد يساعدك على رؤية التفاصيل واتخاذ قرارات أفضل.</p>
+          <div class="eyebrow" data-i18n="eyebrow"><span class="eyebrow-icon">✦</span> إدارة أكثر ذكاءً. قرارات أوضح.</div>
+          <h1 data-i18n="heroTitle">كل أعمالك في مكان واحد مع <span>KARAJA ERP</span></h1>
+          <p class="hero-lead" data-i18n="heroLead">نظّم المبيعات والمخزون والمشتريات، وتابع حركة منشأتك من خلال نظام واحد يساعدك على رؤية التفاصيل واتخاذ قرارات أفضل.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" data-demo-link href="https://drive.google.com/uc?export=download&id=18-2imizjm1sXitnvryO1qAdh4g-kh0l8" target="_blank" rel="noopener">جرّب النظام الآن <span>←</span></a>
-            <a class="btn btn-ghost" href="#features">اكتشف المميزات <span>⌄</span></a>
+            <a class="btn btn-primary" data-demo-link href="https://drive.google.com/uc?export=download&id=18-2imizjm1sXitnvryO1qAdh4g-kh0l8" target="_blank" rel="noopener" data-i18n="heroDemo">جرّب النظام الآن <span>←</span></a>
+            <a class="btn btn-ghost" href="#features" data-i18n="heroExplore">اكتشف المميزات <span>⌄</span></a>
           </div>
           <div class="hero-proof">
             <div class="proof-icon">✓</div>
-            <p><strong>واجهة عربية سهلة</strong><span>تجربة استخدام واضحة على الكمبيوتر والجوال</span></p>
+            <p data-i18n="heroProof"><strong>واجهة عربية سهلة</strong><span>تجربة استخدام واضحة على الكمبيوتر والجوال</span></p>
           </div>
           <div class="live-counters" aria-live="polite">
-            <div class="live-counter"><strong data-counter="visits">1,000+</strong><span>زيارة للموقع</span></div>
-            <div class="live-counter"><strong data-counter="downloads">1,000+</strong><span>تحميل للنسخة التجريبية</span></div>
+            <div class="live-counter"><strong data-counter="visits">1,000+</strong><span data-i18n="cVisits">زيارة للموقع</span></div>
+            <div class="live-counter"><strong data-counter="downloads">1,000+</strong><span data-i18n="cDownloads">تحميل للنسخة التجريبية</span></div>
           </div>
         </div>
 
         <div class="hero-artwork">
           <img src="assets/images/karaja-erp-promo.jpeg"
-               alt="إعلان KARAJA ERP يوضح لوحة البرنامج ومجالات استخدامه ومميزاته"
+               data-i18n-alt="heroAlt" alt="إعلان KARAJA ERP يوضح لوحة البرنامج ومجالات استخدامه ومميزاته"
                loading="eager">
-          <div class="artwork-caption"><span>✦</span> KARAJA ERP — إدارة أذكى، لإنجاز أكبر</div>
+          <div class="artwork-caption" data-i18n="caption"><span>✦</span> KARAJA ERP — إدارة أذكى، لإنجاز أكبر</div>
         </div>
       </div>
       <div class="hero-bottom-line"></div>
@@ -101,17 +103,17 @@
 
     <section class="trust-strip">
       <div class="container trust-inner">
-        <span>مصمم لاحتياجات الأعمال اليومية</span>
-        <div><b>المبيعات</b><i></i><b>المخزون</b><i></i><b>المشتريات</b><i></i><b>التقارير</b></div>
+        <span data-i18n="trust">مصمم لاحتياجات الأعمال اليومية</span>
+        <div data-i18n="trustItems"><b>المبيعات</b><i></i><b>المخزون</b><i></i><b>المشتريات</b><i></i><b>التقارير</b></div>
       </div>
     </section>
 
     <section class="section video-section" id="video">
       <div class="container">
         <div class="section-heading">
-          <span class="section-kicker">شاهد البرنامج</span>
-          <h2>تعرّف على KARAJA ERP في دقائق</h2>
-          <p>فيديو قصير يوضح واجهة البرنامج وأهم مميزاته وكيف يساعدك على إدارة أعمالك.</p>
+          <span class="section-kicker" data-i18n="vKicker">شاهد البرنامج</span>
+          <h2 data-i18n="vTitle">تعرّف على KARAJA ERP في دقائق</h2>
+          <p data-i18n="vText">فيديو قصير يوضح واجهة البرنامج وأهم مميزاته وكيف يساعدك على إدارة أعمالك.</p>
         </div>
         <div class="video-frame">
           <video controls playsinline preload="metadata" poster="assets/images/karaja-erp-promo.jpeg">
@@ -125,34 +127,34 @@
     <section class="section" id="features">
       <div class="container">
         <div class="section-heading">
-          <span class="section-kicker">مميزات النظام</span>
-          <h2>تحكّم أكبر، بخطوات أبسط</h2>
-          <p>أدوات تساعدك على تنظيم العمليات اليومية ومتابعة التفاصيل المهمة دون تشتت بين عدة ملفات وأنظمة.</p>
+          <span class="section-kicker" data-i18n="fKicker">مميزات النظام</span>
+          <h2 data-i18n="fTitle">تحكّم أكبر، بخطوات أبسط</h2>
+          <p data-i18n="fText">أدوات تساعدك على تنظيم العمليات اليومية ومتابعة التفاصيل المهمة دون تشتت بين عدة ملفات وأنظمة.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-icon blue">▤</div><h3>إدارة المبيعات</h3>
-            <p>سجّل عمليات البيع، وأنشئ الفواتير، وتابع تفاصيل المعاملات والعملاء بسهولة.</p><span class="card-number">01</span>
+            <div class="feature-icon blue">▤</div><h3 data-i18n="f1t">إدارة المبيعات</h3>
+            <p data-i18n="f1p">سجّل عمليات البيع، وأنشئ الفواتير، وتابع تفاصيل المعاملات والعملاء بسهولة.</p><span class="card-number">01</span>
           </article>
           <article class="feature-card">
-            <div class="feature-icon cyan">▦</div><h3>إدارة المخزون</h3>
-            <p>نظّم الأصناف والكميات وحركة الإدخال والإخراج، وراقب مستويات المخزون.</p><span class="card-number">02</span>
+            <div class="feature-icon cyan">▦</div><h3 data-i18n="f2t">إدارة المخزون</h3>
+            <p data-i18n="f2p">نظّم الأصناف والكميات وحركة الإدخال والإخراج، وراقب مستويات المخزون.</p><span class="card-number">02</span>
           </article>
           <article class="feature-card">
-            <div class="feature-icon violet">⇄</div><h3>المشتريات والموردون</h3>
-            <p>تابع أوامر الشراء والموردين وتكاليف التوريد ضمن دورة عمل منظمة.</p><span class="card-number">03</span>
+            <div class="feature-icon violet">⇄</div><h3 data-i18n="f3t">المشتريات والموردون</h3>
+            <p data-i18n="f3p">تابع أوامر الشراء والموردين وتكاليف التوريد ضمن دورة عمل منظمة.</p><span class="card-number">03</span>
           </article>
           <article class="feature-card">
-            <div class="feature-icon teal">▧</div><h3>التقارير والتحليلات</h3>
-            <p>اطّلع على ملخصات وتقارير تساعدك على فهم الأداء ومراجعة حركة العمل.</p><span class="card-number">04</span>
+            <div class="feature-icon teal">▧</div><h3 data-i18n="f4t">التقارير والتحليلات</h3>
+            <p data-i18n="f4p">اطّلع على ملخصات وتقارير تساعدك على فهم الأداء ومراجعة حركة العمل.</p><span class="card-number">04</span>
           </article>
           <article class="feature-card">
-            <div class="feature-icon orange">♙</div><h3>العملاء والموردون</h3>
-            <p>اجمع بيانات الأطراف وتعاملاتهم في مكان واحد لتسهيل المتابعة والرجوع إليها.</p><span class="card-number">05</span>
+            <div class="feature-icon orange">♙</div><h3 data-i18n="f5t">العملاء والموردون</h3>
+            <p data-i18n="f5p">اجمع بيانات الأطراف وتعاملاتهم في مكان واحد لتسهيل المتابعة والرجوع إليها.</p><span class="card-number">05</span>
           </article>
           <article class="feature-card">
-            <div class="feature-icon pink">⌘</div><h3>واجهة سهلة الاستخدام</h3>
-            <p>تنقّل واضح باللغة العربية وتصميم متجاوب يناسب شاشات الكمبيوتر والجوال.</p><span class="card-number">06</span>
+            <div class="feature-icon pink">⌘</div><h3 data-i18n="f6t">واجهة سهلة الاستخدام</h3>
+            <p data-i18n="f6p">تنقّل واضح باللغة العربية وتصميم متجاوب يناسب شاشات الكمبيوتر والجوال.</p><span class="card-number">06</span>
           </article>
         </div>
       </div>
@@ -161,30 +163,30 @@
     <section class="modules-section" id="modules">
       <div class="container modules-grid">
         <div class="modules-copy">
-          <span class="section-kicker">منظومة متكاملة</span>
-          <h2>من أول فاتورة<br>إلى صورة أشمل لأعمالك</h2>
-          <p>اجعل تفاصيل نشاطك أكثر ترتيباً. يساعدك KARAJA ERP على ربط العمليات الأساسية ومتابعتها من واجهة واحدة.</p>
-          <ul class="check-list">
+          <span class="section-kicker" data-i18n="mKicker">منظومة متكاملة</span>
+          <h2 data-i18n="mTitle">من أول فاتورة<br>إلى صورة أشمل لأعمالك</h2>
+          <p data-i18n="mText">اجعل تفاصيل نشاطك أكثر ترتيباً. يساعدك KARAJA ERP على ربط العمليات الأساسية ومتابعتها من واجهة واحدة.</p>
+          <ul class="check-list" data-i18n="mList">
             <li><span>✓</span> متابعة دورة البيع والشراء</li>
             <li><span>✓</span> تنظيم الأصناف وحركة المستودع</li>
             <li><span>✓</span> الوصول إلى بيانات وتقارير العمل</li>
           </ul>
-          <a class="text-link" href="#contact">تعرّف على النظام <span>←</span></a>
+          <a class="text-link" href="#contact" data-i18n="mLink">تعرّف على النظام <span>←</span></a>
         </div>
         <div class="module-visual">
           <div class="module-card module-card-main">
-            <div class="module-card-head"><span>مركز إدارة العمليات</span><span class="live-label"><i></i> واجهة توضيحية</span></div>
+            <div class="module-card-head"><span data-i18n="mCenter">مركز إدارة العمليات</span><span class="live-label" data-i18n="mLive"><i></i> واجهة توضيحية</span></div>
             <div class="workflow">
-              <div class="workflow-step"><span class="workflow-icon">▤</span><div><b>المبيعات</b><small>الفواتير والطلبات</small></div><span class="workflow-arrow">←</span></div>
+              <div class="workflow-step"><span class="workflow-icon">▤</span><div data-i18n="w1"><b>المبيعات</b><small>الفواتير والطلبات</small></div><span class="workflow-arrow">←</span></div>
               <div class="workflow-connector"></div>
-              <div class="workflow-step"><span class="workflow-icon stock">▦</span><div><b>المخزون</b><small>الأصناف والكميات</small></div><span class="workflow-arrow">←</span></div>
+              <div class="workflow-step"><span class="workflow-icon stock">▦</span><div data-i18n="w2"><b>المخزون</b><small>الأصناف والكميات</small></div><span class="workflow-arrow">←</span></div>
               <div class="workflow-connector"></div>
-              <div class="workflow-step"><span class="workflow-icon reports">▧</span><div><b>التقارير</b><small>المتابعة والمؤشرات</small></div><span class="workflow-arrow">←</span></div>
+              <div class="workflow-step"><span class="workflow-icon reports">▧</span><div data-i18n="w3"><b>التقارير</b><small>المتابعة والمؤشرات</small></div><span class="workflow-arrow">←</span></div>
             </div>
-            <div class="module-foot"><span>كل خطوة أوضح</span><span class="foot-mark">KARAJA ERP</span></div>
+            <div class="module-foot"><span data-i18n="mFoot">كل خطوة أوضح</span><span class="foot-mark">KARAJA ERP</span></div>
           </div>
           <div class="module-orbit orbit-a"></div><div class="module-orbit orbit-b"></div>
-          <div class="module-bubble bubble-a">إدارة أسهل</div><div class="module-bubble bubble-b">بيانات منظمة</div>
+          <div class="module-bubble bubble-a" data-i18n="bubbleA">إدارة أسهل</div><div class="module-bubble bubble-b" data-i18n="bubbleB">بيانات منظمة</div>
         </div>
       </div>
     </section>
@@ -192,15 +194,15 @@
     <section class="section why-section" id="why-us">
       <div class="container">
         <div class="section-heading">
-          <span class="section-kicker">لماذا KARAJA ERP؟</span>
-          <h2>التقنية التي تخدم طريقة عملك</h2>
-          <p>نركز على ما تحتاجه المنشأة في يومها: وضوح الإجراءات، سهولة الوصول للمعلومة، وتنظيم العمليات.</p>
+          <span class="section-kicker" data-i18n="yKicker">لماذا KARAJA ERP؟</span>
+          <h2 data-i18n="yTitle">التقنية التي تخدم طريقة عملك</h2>
+          <p data-i18n="yText">نركز على ما تحتاجه المنشأة في يومها: وضوح الإجراءات، سهولة الوصول للمعلومة، وتنظيم العمليات.</p>
         </div>
         <div class="why-grid">
-          <div class="why-item"><span class="why-icon">◎</span><div><h3>وضوح في المتابعة</h3><p>اجمع معلومات العمليات الأساسية في واجهة واحدة.</p></div></div>
-          <div class="why-item"><span class="why-icon">⌁</span><div><h3>مرونة في الاستخدام</h3><p>واجهة عربية وتجربة متجاوبة مع مختلف الأجهزة.</p></div></div>
-          <div class="why-item"><span class="why-icon">◈</span><div><h3>تنظيم أفضل</h3><p>خفّف الاعتماد على الملفات المتفرقة في متابعة العمل.</p></div></div>
-          <div class="why-item"><span class="why-icon">↗</span><div><h3>رؤية تساعدك</h3><p>استخدم التقارير لمراجعة الأداء واتخاذ قرارات مدروسة.</p></div></div>
+          <div class="why-item"><span class="why-icon">◎</span><div data-i18n="y1"><h3>وضوح في المتابعة</h3><p>اجمع معلومات العمليات الأساسية في واجهة واحدة.</p></div></div>
+          <div class="why-item"><span class="why-icon">⌁</span><div data-i18n="y2"><h3>مرونة في الاستخدام</h3><p>واجهة عربية وتجربة متجاوبة مع مختلف الأجهزة.</p></div></div>
+          <div class="why-item"><span class="why-icon">◈</span><div data-i18n="y3"><h3>تنظيم أفضل</h3><p>خفّف الاعتماد على الملفات المتفرقة في متابعة العمل.</p></div></div>
+          <div class="why-item"><span class="why-icon">↗</span><div data-i18n="y4"><h3>رؤية تساعدك</h3><p>استخدم التقارير لمراجعة الأداء واتخاذ قرارات مدروسة.</p></div></div>
         </div>
       </div>
     </section>
@@ -210,33 +212,55 @@
         <div class="cta-panel">
           <div class="cta-decoration"></div>
           <div class="cta-content">
-            <span class="section-kicker light">ابدأ بالتعرّف على النظام</span>
-            <h2>خطوتك الأولى نحو إدارة أكثر تنظيماً</h2>
-            <p>شاهد كيف يمكن لـ KARAJA ERP أن يساعدك في إدارة المبيعات والمخزون.</p>
-            <a class="btn btn-white" data-demo-link href="https://drive.google.com/uc?export=download&id=18-2imizjm1sXitnvryO1qAdh4g-kh0l8" target="_blank" rel="noopener">جرّب النسخة التجريبية <span>←</span></a>
+            <span class="section-kicker light" data-i18n="ctaKicker">ابدأ بالتعرّف على النظام</span>
+            <h2 data-i18n="ctaTitle">خطوتك الأولى نحو إدارة أكثر تنظيماً</h2>
+            <p data-i18n="ctaText">شاهد كيف يمكن لـ KARAJA ERP أن يساعدك في إدارة المبيعات والمخزون.</p>
+            <a class="btn btn-white" data-demo-link href="https://drive.google.com/uc?export=download&id=18-2imizjm1sXitnvryO1qAdh4g-kh0l8" target="_blank" rel="noopener" data-i18n="ctaBtn">جرّب النسخة التجريبية <span>←</span></a>
           </div>
           <div class="cta-symbol">K<span>.</span></div>
         </div>
       </div>
     </section>
 
+    <section class="section rating-section" id="rating">
+      <div class="container">
+        <div class="rating-card">
+          <span class="section-kicker" data-i18n="rKicker">رأيك يهمنا</span>
+          <h2 data-i18n="rTitle">قيّم تجربتك مع الموقع</h2>
+          <div class="rating-summary" aria-live="polite">
+            <strong data-rating-avg>—</strong>
+            <span class="rating-avg-stars" aria-hidden="true"><i data-rating-avg-stars style="width:0%"></i></span>
+            <small data-rating-count></small>
+          </div>
+          <div class="rating-stars" role="radiogroup" data-i18n-aria="rAria" aria-label="اختر تقييمك من 1 إلى 5 نجوم">
+            <button type="button" class="star" data-star="1" role="radio" aria-checked="false" aria-label="1">★</button>
+            <button type="button" class="star" data-star="2" role="radio" aria-checked="false" aria-label="2">★</button>
+            <button type="button" class="star" data-star="3" role="radio" aria-checked="false" aria-label="3">★</button>
+            <button type="button" class="star" data-star="4" role="radio" aria-checked="false" aria-label="4">★</button>
+            <button type="button" class="star" data-star="5" role="radio" aria-checked="false" aria-label="5">★</button>
+          </div>
+          <p class="rating-msg" data-rating-msg></p>
+        </div>
+      </div>
+    </section>
+
     <section class="section faq-section" id="faq">
       <div class="container faq-grid">
-        <div class="faq-intro"><span class="section-kicker">أسئلة شائعة</span><h2>هل لديك سؤال؟</h2><p>إليك إجابات مختصرة عن بعض الأسئلة المتعلقة بالنظام.</p></div>
+        <div class="faq-intro" data-i18n="faqIntro"><span class="section-kicker">أسئلة شائعة</span><h2>هل لديك سؤال؟</h2><p>إليك إجابات مختصرة عن بعض الأسئلة المتعلقة بالنظام.</p></div>
         <div class="faq-list">
-          <details><summary>ما هو KARAJA ERP؟ <span>＋</span></summary><p>هو نظام لإدارة عمليات الأعمال، ويركز في هذه الصفحة على المبيعات والمخزون والمشتريات والتقارير. يمكنك التواصل معنا لمعرفة الوحدات المتاحة في الإصدار الحالي.</p></details>
-          <details><summary>هل يمكنني تجربة النظام قبل التواصل؟ <span>＋</span></summary><p>نعم، استخدم زر «جرّب النظام الآن» لتحميل ملف تنصيب النسخة التجريبية مباشرة على جهازك (ويندوز).</p></details>
-          <details><summary>هل يعمل على الجوال؟ <span>＋</span></summary><p>صفحة التعريف هذه متجاوبة مع الجوال والكمبيوتر. أما توافق النظام نفسه فيعتمد على إصدار التطبيق المنشور.</p></details>
-          <details><summary>كيف أحصل على عرض أو تفاصيل أكثر؟ <span>＋</span></summary><p>تواصل معنا عبر واتساب أو البريد الإلكتروني باستخدام بيانات الاتصال التي تضيفها في ملف الإعدادات.</p></details>
+          <details data-i18n="q1"><summary>ما هو KARAJA ERP؟ <span>＋</span></summary><p>هو نظام لإدارة عمليات الأعمال، ويركز في هذه الصفحة على المبيعات والمخزون والمشتريات والتقارير. يمكنك التواصل معنا لمعرفة الوحدات المتاحة في الإصدار الحالي.</p></details>
+          <details data-i18n="q2"><summary>هل يمكنني تجربة النظام قبل التواصل؟ <span>＋</span></summary><p>نعم، استخدم زر «جرّب النظام الآن» لتحميل ملف تنصيب النسخة التجريبية مباشرة على جهازك (ويندوز).</p></details>
+          <details data-i18n="q3"><summary>هل يعمل على الجوال؟ <span>＋</span></summary><p>صفحة التعريف هذه متجاوبة مع الجوال والكمبيوتر. أما توافق النظام نفسه فيعتمد على إصدار التطبيق المنشور.</p></details>
+          <details data-i18n="q4"><summary>كيف أحصل على عرض أو تفاصيل أكثر؟ <span>＋</span></summary><p>تواصل معنا عبر واتساب من قسم «تواصل معنا» أسفل الصفحة، وسنرد عليك بكل التفاصيل.</p></details>
         </div>
       </div>
     </section>
 
     <section class="contact-section" id="contact">
       <div class="container contact-grid">
-        <div><span class="section-kicker">تواصل معنا</span><h2>دعنا نساعدك في اختيار الحل المناسب</h2><p>اطلب تجربة النظام أو تواصل معنا لمعرفة المزيد عن إمكانياته.</p></div>
+        <div data-i18n="contactIntro"><span class="section-kicker">تواصل معنا</span><h2>دعنا نساعدك في اختيار الحل المناسب</h2><p>اطلب تجربة النظام أو تواصل معنا لمعرفة المزيد عن إمكانياته.</p></div>
         <div class="contact-actions">
-          <a class="btn btn-primary" data-whatsapp-link href="#" target="_blank" rel="noopener">تواصل عبر واتساب <span>↗</span></a>
+          <a class="btn btn-primary" data-whatsapp-link href="#" target="_blank" rel="noopener" data-i18n="contactWa">تواصل عبر واتساب <span>↗</span></a>
           <small data-company-name>التقنية المرنة لنظم المعلومات</small>
         </div>
       </div>
@@ -246,8 +270,8 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <a class="brand footer-brand" href="#top"><span class="brand-mark">K</span><span class="brand-copy"><strong>KARAJA</strong><small>ERP SYSTEM</small></span></a>
-      <p>© <span id="currentYear"></span> KARAJA ERP. جميع الحقوق محفوظة.</p>
-      <a href="#top" class="back-top">العودة للأعلى ↑</a>
+      <p>© <span id="currentYear"></span> KARAJA ERP. <span data-i18n="rights">جميع الحقوق محفوظة.</span></p>
+      <a href="#top" class="back-top" data-i18n="backTop">العودة للأعلى ↑</a>
     </div>
   </footer>
 </body>
