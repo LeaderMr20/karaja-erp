@@ -42,10 +42,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=9">
-  <script defer src="assets/js/config.js?v=9"></script>
-  <script defer src="assets/js/i18n.js?v=9"></script>
-  <script defer src="assets/js/main.js?v=9"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=10">
+  <script defer src="assets/js/config.js?v=10"></script>
+  <script defer src="assets/js/i18n.js?v=10"></script>
+  <script defer src="assets/js/main.js?v=10"></script>
 </head>
 <body>
   <div class="announcement">
@@ -64,6 +64,7 @@
       </a>
       <nav class="main-nav" id="mainNav">
         <a href="#video" data-i18n="navVideo">شاهد البرنامج</a>
+        <a href="#screens" data-i18n="navScreens">صور البرنامج</a>
         <a href="#features" data-i18n="navFeatures">المميزات</a>
         <a href="#modules" data-i18n="navModules">إدارة أعمالك</a>
         <a href="#why-us" data-i18n="navWhy">لماذا كراجة؟</a>
@@ -132,6 +133,66 @@
             <source src="assets/video/KarajaERP-promo.mp4" type="video/mp4">
             متصفحك لا يدعم تشغيل الفيديو.
           </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="screens">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker" data-i18n="gKicker">من داخل البرنامج</span>
+          <h2 data-i18n="gTitle">لقطات حقيقية من KARAJA ERP</h2>
+          <p data-i18n="gText">هذه شاشات فعلية من البرنامج. اضغط على أي صورة لتكبيرها.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-shot="0" data-i18n-aria="gOpen" aria-label="تكبير الصورة">
+              <img src="assets/images/screens/dashboard.jpg" width="1440" height="675" loading="lazy" decoding="async" data-i18n-alt="g1" alt="لوحة تحكم بأهم المؤشرات لحظة بلحظة">
+            </button>
+            <figcaption data-i18n="g1">لوحة تحكم بأهم المؤشرات لحظة بلحظة</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-shot="1" data-i18n-aria="gOpen" aria-label="تكبير الصورة">
+              <img src="assets/images/screens/pos.jpg" width="1440" height="675" loading="lazy" decoding="async" data-i18n-alt="g2" alt="نقطة بيع سريعة بالاسم أو الباركود">
+            </button>
+            <figcaption data-i18n="g2">نقطة بيع سريعة بالاسم أو الباركود</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-shot="2" data-i18n-aria="gOpen" aria-label="تكبير الصورة">
+              <img src="assets/images/screens/invoice.jpg" width="1440" height="675" loading="lazy" decoding="async" data-i18n-alt="g3" alt="فاتورة ضريبية برمز QR — كاشير أو A4">
+            </button>
+            <figcaption data-i18n="g3">فاتورة ضريبية برمز QR — كاشير أو A4</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-shot="3" data-i18n-aria="gOpen" aria-label="تكبير الصورة">
+              <img src="assets/images/screens/inventory.jpg" width="1440" height="675" loading="lazy" decoding="async" data-i18n-alt="g4" alt="مخزون محدّث مع تنبيه عند الحد الأدنى">
+            </button>
+            <figcaption data-i18n="g4">مخزون محدّث مع تنبيه عند الحد الأدنى</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-shot="4" data-i18n-aria="gOpen" aria-label="تكبير الصورة">
+              <img src="assets/images/screens/purchases.jpg" width="1440" height="675" loading="lazy" decoding="async" data-i18n-alt="g5" alt="مشتريات وموردون ومصروفات">
+            </button>
+            <figcaption data-i18n="g5">مشتريات وموردون ومصروفات</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-shot="5" data-i18n-aria="gOpen" aria-label="تكبير الصورة">
+              <img src="assets/images/screens/zatca.jpg" width="1440" height="675" loading="lazy" decoding="async" data-i18n-alt="g6" alt="الربط مع منصة فاتورة (ZATCA) — المرحلة الثانية">
+            </button>
+            <figcaption data-i18n="g6">الربط مع منصة فاتورة (ZATCA) — المرحلة الثانية</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-shot="6" data-i18n-aria="gOpen" aria-label="تكبير الصورة">
+              <img src="assets/images/screens/vat-report.jpg" width="1440" height="675" loading="lazy" decoding="async" data-i18n-alt="g7" alt="إقرار ضريبة القيمة المضافة جاهز + تصدير Excel">
+            </button>
+            <figcaption data-i18n="g7">إقرار ضريبة القيمة المضافة جاهز + تصدير Excel</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-shot="7" data-i18n-aria="gOpen" aria-label="تكبير الصورة">
+              <img src="assets/images/screens/english.jpg" width="1440" height="675" loading="lazy" decoding="async" data-i18n-alt="g8" alt="واجهة عربية وإنجليزية مع تعدد الفروع والمستخدمين">
+            </button>
+            <figcaption data-i18n="g8">واجهة عربية وإنجليزية مع تعدد الفروع والمستخدمين</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -304,6 +365,16 @@
     <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A12.9 12.9 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.62c-2.03 0-4-.55-5.73-1.58l-.41-.24-3.96 1.03 1.06-3.86-.27-.4A10.57 10.57 0 0 1 5.4 16c0-5.86 4.77-10.62 10.64-10.62 5.86 0 10.6 4.76 10.6 10.62 0 5.86-4.74 10.62-10.6 10.62Zm5.83-7.95c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.21-.18-.32-.02-.5.14-.65.15-.14.32-.37.48-.56.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.3.32-1.12 1.09-1.12 2.66 0 1.57 1.14 3.08 1.3 3.3.16.2 2.25 3.43 5.44 4.81.76.33 1.35.52 1.81.67.76.24 1.46.2 2 .12.62-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37Z"/></svg>
     <span class="wa-float-label" data-i18n="waFloatLabel">تواصل معنا</span>
   </a>
+
+  <dialog class="lightbox" id="lightbox" data-i18n-aria="gViewer" aria-label="عارض الصور">
+    <button type="button" class="lb-close" data-lb="close" data-i18n-aria="gClose" aria-label="إغلاق">✕</button>
+    <button type="button" class="lb-nav lb-prev" data-lb="prev" data-i18n-aria="gPrev" aria-label="الصورة السابقة">‹</button>
+    <figure class="lb-figure">
+      <img class="lb-img" alt="">
+      <figcaption class="lb-cap"></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" data-lb="next" data-i18n-aria="gNext" aria-label="الصورة التالية">›</button>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container footer-inner">

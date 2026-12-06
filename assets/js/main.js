@@ -203,6 +203,49 @@
     });
   }
 
+  /* ---------------- Screenshot gallery + lightbox ---------------- */
+  const lightbox = document.getElementById("lightbox");
+  const shotBtns = Array.from(document.querySelectorAll(".shot-btn"));
+  if (lightbox && shotBtns.length && typeof lightbox.showModal === "function") {
+    const lbImg = lightbox.querySelector(".lb-img");
+    const lbCap = lightbox.querySelector(".lb-cap");
+    let current = 0;
+
+    const show = (i) => {
+      current = (i + shotBtns.length) % shotBtns.length;
+      const img = shotBtns[current].querySelector("img");
+      const cap = shotBtns[current].parentElement.querySelector("figcaption");
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = cap ? cap.textContent : "";
+    };
+
+    shotBtns.forEach((btn, i) => btn.addEventListener("click", () => { show(i); lightbox.showModal(); }));
+
+    // In RTL the "next" arrow sits on the left, so map buttons/keys by visual direction.
+    const step = (visualDir) => show(current + (document.documentElement.dir === "rtl" ? -visualDir : visualDir));
+    lightbox.addEventListener("click", (e) => {
+      const action = e.target.closest("[data-lb]")?.dataset.lb;
+      if (action === "close" || e.target === lightbox) lightbox.close();
+      else if (action === "next") show(current + 1);
+      else if (action === "prev") show(current - 1);
+    });
+    lightbox.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") step(1);
+      else if (e.key === "ArrowLeft") step(-1);
+    });
+
+    // Swipe on touch screens.
+    let touchX = null;
+    lightbox.addEventListener("touchstart", (e) => { touchX = e.touches[0].clientX; }, { passive: true });
+    lightbox.addEventListener("touchend", (e) => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+      touchX = null;
+    });
+  }
+
   /* ---------------- Misc ---------------- */
   const year = document.getElementById("currentYear");
   if (year) year.textContent = new Date().getFullYear();
