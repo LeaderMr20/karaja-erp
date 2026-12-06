@@ -241,3 +241,34 @@ button{font:inherit}
 .rating-stars .star:disabled{cursor:default}
 .rating-msg{min-height:22px;margin:12px 0 0;font-size:13px;font-weight:700;color:#0c9b76}
 @media(max-width:700px){.rating-card{padding:28px 18px}.rating-stars .star{font-size:34px}}
+
+/* Header tools (language + menu) */
+.nav-tools{display:flex;align-items:center;gap:8px}
+@media(max-width:700px){.lang-toggle{padding:7px 11px}}
+
+/* Download note */
+.demo-note{margin:12px 0 0;font-size:11px;line-height:1.8;color:var(--muted)}
+.demo-note b{color:#17394e}
+.demo-note span{font-size:10px;color:#8a9ca8}
+.demo-note.light{color:#d6efff;margin-top:12px}
+
+/* Sectors */
+.sectors-section{background:var(--pale)}
+.sector-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sector-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 14px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.sector-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfe6f2}
+.sector-icon{width:58px;height:58px;display:grid;place-items:center;font-size:28px;border-radius:16px;background:#eaf7fd;color:var(--blue)}
+.sector-card b{font-size:14px;font-weight:800;color:#17394e}
+.sector-cta{background:linear-gradient(145deg,#0f8fcf,#075b91);border-color:transparent}
+.sector-cta b{color:#fff}.sector-cta .sector-icon{background:#ffffff26}
+@media(max-width:900px){.sector-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.sector-card{padding:20px 10px}.sector-icon{width:50px;height:50px;font-size:24px}.sector-card b{font-size:12.5px}}
+
+/* Floating WhatsApp button */
+.wa-float{position:fixed;bottom:22px;inset-inline-end:22px;z-index:50;display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;border-radius:999px;padding:12px;box-shadow:0 12px 30px rgba(18,140,70,.35);transition:transform .2s ease,box-shadow .2s ease}
+.wa-float:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 16px 36px rgba(18,140,70,.45)}
+.wa-float:focus-visible{outline:3px solid #9fe8bb;outline-offset:3px}
+.wa-float-label{font-size:13px;font-weight:800;padding-inline-end:6px}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:inherit;background:#25d366;z-index:-1;animation:waPulse 2.4s ease-out infinite}
+@keyframes waPulse{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.35);opacity:0}}
+@media(max-width:700px){.wa-float{bottom:16px;inset-inline-end:16px}.wa-float-label{display:none}}
