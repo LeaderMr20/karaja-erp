@@ -300,5 +300,4 @@ button{font:inherit}
 .lb-close{top:18px;inset-inline-end:18px;width:44px;height:44px;border-radius:50%;font-size:20px}
 .lb-nav{top:50%;margin-top:-28px;width:56px;height:56px;border-radius:50%;font-size:36px;line-height:1}
 .lb-prev{inset-inline-start:18px}.lb-next{inset-inline-end:18px}
-[dir="rtl"] .lb-nav{transform:scaleX(-1)}
 @media(max-width:700px){.lb-nav{width:44px;height:44px;font-size:28px;margin-top:-22px}.lb-prev{inset-inline-start:8px}.lb-next{inset-inline-end:8px}.lb-cap{font-size:13px;padding:0 50px}}
