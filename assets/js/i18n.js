@@ -45,7 +45,7 @@ window.KARAJA_I18N = {
     edNetText: "For shops and supermarkets with more than one cashier: one manager device controls them all.",
     edNetList: "<li>Everything in the single edition</li><li>Connect several cashier devices to a manager device</li><li>Keep selling even when the network drops</li><li>Monitor and control devices remotely</li>",
     edNetBtn: "Download network edition <span>→</span>",
-    edNetMeta: "For Windows · 80 MB · Google Drive may show a warning — click “Download anyway”",
+    edNetMeta: "For Windows · Latest version · Google Drive may show a warning — click “Download anyway”",
     dgPos1: "Cashier 1",
     dgPos2: "Cashier 2",
     dgPos3: "Cashier 3",
