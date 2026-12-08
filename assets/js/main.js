@@ -120,9 +120,11 @@
   counterCall(visitAction, "visits").then((v) => showCount("visits", v));
   counterCall("get", "downloads").then((v) => showCount("downloads", v));
 
-  document.querySelectorAll("[data-demo-link]").forEach((link) => {
+  // Every download (single or network edition) adds to the total; the network edition is also counted on its own.
+  document.querySelectorAll("[data-demo-link], [data-net-link]").forEach((link) => {
     link.addEventListener("click", () => {
       counterCall("hit", "downloads").then((v) => showCount("downloads", v));
+      if (link.hasAttribute("data-net-link")) counterCall("hit", "downloads_net");
     });
   });
 
