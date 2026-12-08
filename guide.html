@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087fbd">
+  <title>دليل استخدام KARAJA ERP — شرح البرنامج خطوة بخطوة</title>
+  <meta name="description" content="دليل مصوّر خطوة بخطوة لكل أجزاء برنامج KARAJA ERP: نقطة البيع، الفواتير، المخزون، المشتريات، التقارير، الإعدادات، ونسخة الشبكة متعددة الأجهزة.">
+  <link rel="canonical" href="https://leadermr20.github.io/karaja-erp/guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="دليل استخدام KARAJA ERP">
+  <meta property="og:description" content="شرح مصوّر خطوة بخطوة لكل أجزاء البرنامج، بما فيها نسخة الشبكة.">
+  <meta property="og:image" content="https://leadermr20.github.io/karaja-erp/assets/images/guide/pos.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=15">
+  <link rel="stylesheet" href="assets/css/guide.css?v=1">
+  <script defer src="assets/js/config.js?v=15"></script>
+  <script defer src="assets/js/guide.js?v=1"></script>
+</head>
+<body class="guide-page">
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="KARAJA ERP الصفحة الرئيسية">
+        <span class="brand-mark">K</span>
+        <span class="brand-copy"><strong>KARAJA</strong><small>ERP SYSTEM</small></span>
+      </a>
+      <div class="g-head-actions">
+        <a class="g-head-link" href="index.html">← العودة للموقع</a>
+        <a class="nav-cta" href="index.html#network">تحميل البرنامج</a>
+        <button class="g-toc-toggle" id="tocToggle" type="button" aria-expanded="false" aria-controls="guideToc">☰ المحتويات</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="g-hero">
+    <div class="container">
+      <span class="section-kicker">دليل المستخدم</span>
+      <h1>دليل استخدام <span>KARAJA ERP</span></h1>
+      <p>شرح مصوّر خطوة بخطوة لكل أجزاء البرنامج، من أول تشغيل حتى تشغيل عدة أجهزة كاشير على الشبكة. الشرح لنسخة الشبكة لأنها تشمل كل ما في النسخة المفردة.</p>
+      <div class="g-hero-cards">
+        <a class="g-hero-card" href="#start"><span aria-hidden="true">🚀</span><b>البدء</b><small>قسمان</small></a>
+        <a class="g-hero-card" href="#daily"><span aria-hidden="true">🛒</span><b>العمل اليومي</b><small>4 أقسام</small></a>
+        <a class="g-hero-card" href="#stock"><span aria-hidden="true">📦</span><b>الأصناف والمخزون والمشتريات</b><small>4 أقسام</small></a>
+        <a class="g-hero-card" href="#finance"><span aria-hidden="true">📈</span><b>المصروفات والتقارير</b><small>3 أقسام</small></a>
+        <a class="g-hero-card" href="#settings"><span aria-hidden="true">⚙️</span><b>الإعدادات</b><small>8 أقسام</small></a>
+        <a class="g-hero-card hl" href="#network"><span aria-hidden="true">🖧</span><b>نسخة الشبكة (عدة أجهزة)</b><small>7 أقسام</small></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container g-layout">
+    <aside class="g-toc" id="guideToc" aria-label="محتويات الدليل">
+      <div class="g-toc-inner">
+        <label class="g-search"><span aria-hidden="true">🔍</span><input id="guideSearch" type="search" placeholder="ابحث في الدليل..." aria-label="ابحث في الدليل"></label>
+        <div class="toc-group">
+          <a class="toc-part" href="#start"><span aria-hidden="true">🚀</span> البدء</a>
+          <a class="toc-link" href="#install">التثبيت وأول تسجيل دخول</a>
+          <a class="toc-link" href="#setup">اختيار النشاط وبيانات الفرع</a>
+        </div>
+        <div class="toc-group">
+          <a class="toc-part" href="#daily"><span aria-hidden="true">🛒</span> العمل اليومي</a>
+          <a class="toc-link" href="#dashboard">لوحة التحكم</a>
+          <a class="toc-link" href="#pos">نقطة البيع وإصدار الفاتورة</a>
+          <a class="toc-link" href="#sales">الفواتير</a>
+          <a class="toc-link" href="#returns">المرتجعات (إشعارات دائنة)</a>
+        </div>
+        <div class="toc-group">
+          <a class="toc-part" href="#stock"><span aria-hidden="true">📦</span> الأصناف والمخزون والمشتريات</a>
+          <a class="toc-link" href="#products">المنتجات</a>
+          <a class="toc-link" href="#inventory">المخزون</a>
+          <a class="toc-link" href="#purchases">المشتريات</a>
+          <a class="toc-link" href="#parties">العملاء والموردون</a>
+        </div>
+        <div class="toc-group">
+          <a class="toc-part" href="#finance"><span aria-hidden="true">📈</span> المصروفات والتقارير</a>
+          <a class="toc-link" href="#expenses">المصروفات</a>
+          <a class="toc-link" href="#reports">التقارير</a>
+          <a class="toc-link" href="#vat">تقرير الضريبة (إقرار ضريبة القيمة المضافة)</a>
+        </div>
+        <div class="toc-group">
+          <a class="toc-part" href="#settings"><span aria-hidden="true">⚙️</span> الإعدادات</a>
+          <a class="toc-link" href="#set-branch">الفروع والشعار</a>
+          <a class="toc-link" href="#set-tax">إعدادات الضريبة</a>
+          <a class="toc-link" href="#set-users">المستخدمون والصلاحيات</a>
+          <a class="toc-link" href="#set-business">النشاط والأصناف</a>
+          <a class="toc-link" href="#set-printing">الطباعة</a>
+          <a class="toc-link" href="#set-posmode">وضع شاشة البيع</a>
+          <a class="toc-link" href="#set-zatca">الربط مع منصة فاتورة (ZATCA)</a>
+          <a class="toc-link" href="#set-license">الترخيص</a>
+        </div>
+        <div class="toc-group hl">
+          <a class="toc-part" href="#network"><span aria-hidden="true">🖧</span> نسخة الشبكة (عدة أجهزة)</a>
+          <a class="toc-link" href="#net-how">كيف تعمل نسخة الشبكة؟</a>
+          <a class="toc-link" href="#net-hub">الخطوة 1: تفعيل جهاز المدير</a>
+          <a class="toc-link" href="#net-pair">الخطوة 2: ربط جهاز الكاشير</a>
+          <a class="toc-link" href="#net-devices">إدارة أجهزة الكاشير</a>
+          <a class="toc-link" href="#net-monitor">مراقبة الأجهزة والتحكم عن بُعد</a>
+          <a class="toc-link" href="#net-zatca">فاتورة (ZATCA) في نسخة الشبكة</a>
+          <a class="toc-link" href="#net-trouble">حل المشكلات الشائعة</a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="g-content">
+      <section class="g-part" id="start">
+        <div class="g-part-head"><span class="g-part-icon" aria-hidden="true">🚀</span><h2>البدء</h2></div>
+          <article class="g-section" id="install">
+            <h3><span class="g-num">1</span>التثبيت وأول تسجيل دخول</h3>
+            <p class="g-intro">اختر النسخة المناسبة لمنشأتك من الموقع: النسخة المفردة لجهاز واحد، أو نسخة الشبكة إذا كان لديك أكثر من جهاز كاشير. نسخة الشبكة تعمل أيضًا كجهاز مستقل، فكل ما في هذا الدليل ينطبق على النسختين.</p>
+            
+            <ol class="g-steps">
+              <li>حمّل ملف التنصيب من الموقع، وإذا ظهر تنبيه من Google Drive اضغط «تنزيل على أي حال».</li>
+              <li>شغّل الملف واتبع خطوات التثبيت، ثم افتح البرنامج من سطح المكتب.</li>
+              <li>في شاشة الدخول تكون البيانات الافتراضية معبّأة: البريد <code>admin@karaja.com</code> وكلمة المرور <code>admin123</code>. اضغط «دخول».</li>
+              <li>يمكنك التبديل إلى الواجهة الإنجليزية في أي وقت من زر <b>English</b>.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة تسجيل الدخول"><img src="assets/images/guide/login.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة تسجيل الدخول"></button>
+              <figcaption>شاشة تسجيل الدخول</figcaption>
+            </figure>
+            <div class="g-tip warn"><span aria-hidden="true">⚠️</span><p>غيّر كلمة المرور الافتراضية بعد أول دخول من: الإعدادات ← المستخدمون ← تغيير كلمة المرور.</p></div>
+            
+          </article>
+          <article class="g-section" id="setup">
+            <h3><span class="g-num">2</span>اختيار النشاط وبيانات الفرع</h3>
+            <p class="g-intro">عند أول تشغيل يطلب البرنامج نوع نشاطك وبيانات فرعك الأول، ليجهّز لك فئات وأصنافًا جاهزة تبدأ بها مباشرة.</p>
+            
+            <ol class="g-steps">
+              <li>اختر نشاطك: سوبرماركت، مطعم، صيدلية، ملابس، إلكترونيات، مواد بناء، قطع غيار، مكتبة، عطور، أو نشاط عام.</li>
+              <li>أدخل اسم المحل أو الفرع (مطلوب)، ورقم الهاتف والعنوان.</li>
+              <li>أدخل الرقم الضريبي ورقم السجل التجاري إن وُجدا، فهما يظهران على الفواتير الضريبية.</li>
+              <li>يمكنك تغيير بيانات الدخول من نفس النافذة، أو تركها فارغة للإبقاء على الدخول الافتراضي.</li>
+              <li>اترك خيار «إضافة الأصناف الافتراضية للنشاط» مفعّلًا لتبدأ بأصناف جاهزة، ثم اضغط «اعتماد النشاط».</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: اختيار النشاط التجاري"><img src="assets/images/guide/setup-business.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="اختيار النشاط التجاري"></button>
+              <figcaption>اختيار النشاط التجاري</figcaption>
+            </figure>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: بيانات الفرع الأول"><img src="assets/images/guide/setup-branch.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="بيانات الفرع الأول"></button>
+              <figcaption>بيانات الفرع الأول</figcaption>
+            </figure>
+            <div class="g-tip info"><span aria-hidden="true">💡</span><p>الأصناف الافتراضية للتجربة فقط، ويمكنك تعديلها أو حذفها لاحقًا من: الإعدادات ← النشاط والأصناف.</p></div>
+            
+          </article>
+      </section>
+
+      <section class="g-part" id="daily">
+        <div class="g-part-head"><span class="g-part-icon" aria-hidden="true">🛒</span><h2>العمل اليومي</h2></div>
+          <article class="g-section" id="dashboard">
+            <h3><span class="g-num">3</span>لوحة التحكم</h3>
+            <p class="g-intro">أول شاشة بعد الدخول، وتعطيك صورة سريعة عن أداء اليوم.</p>
+            
+            <ol class="g-steps">
+              <li><b>البطاقات العلوية:</b> مبيعات اليوم، إجمالي المبيعات، عدد الفواتير، وعدد المنتجات التي وصلت للحد الأدنى.</li>
+              <li><b>آخر 7 أيام:</b> رسم بياني لحركة المبيعات اليومية.</li>
+              <li><b>أفضل المنتجات مبيعًا</b> مع الكمية والإيراد، و<b>آخر الفواتير</b> أسفل الشاشة.</li>
+              <li>غيّر الفترة من حقلي التاريخ أعلى الشاشة واضغط «تصفية»، أو «اليوم» للعودة لليوم الحالي.</li>
+              <li>إذا كان لديك أكثر من فرع، اختر الفرع من القائمة أعلى الشريط الجانبي أو «كل الفروع».</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: لوحة التحكم"><img src="assets/images/guide/dashboard.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="لوحة التحكم"></button>
+              <figcaption>لوحة التحكم</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="pos">
+            <h3><span class="g-num">4</span>نقطة البيع وإصدار الفاتورة</h3>
+            <p class="g-intro">شاشة البيع اليومية للكاشير. تضيف الأصناف للسلة، ويحسب البرنامج الضريبة والإجمالي تلقائيًا.</p>
+            
+            <ol class="g-steps">
+              <li>تأكد أن الفرع الصحيح مختار أعلى قائمة المنتجات.</li>
+              <li>ابحث عن الصنف بالاسم أو امسح الباركود، أو صفِّ حسب الفئة، ثم اضغط على الصنف لإضافته للسلة.</li>
+              <li>عدّل الكمية بزرَّي <b>+</b> و<b>−</b>، واحذف أي صنف بعلامة <b>×</b>.</li>
+              <li>أضف خصمًا بالريال عند الحاجة، وراجع المجموع قبل الضريبة وضريبة القيمة المضافة 15% والإجمالي.</li>
+              <li>اختر العميل (أو اتركه «عميل عام»)، وطريقة الدفع: نقدًا، بطاقة، تحويل بنكي، أو آجل.</li>
+              <li>اضغط <b>«تأكيد البيع»</b>، فتظهر الفاتورة الضريبية برمز QR جاهزة للطباعة.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة نقطة البيع"><img src="assets/images/guide/pos.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة نقطة البيع"></button>
+              <figcaption>شاشة نقطة البيع</figcaption>
+            </figure>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: الفاتورة الضريبية برمز QR بعد تأكيد البيع"><img src="assets/images/guide/invoice.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="الفاتورة الضريبية برمز QR بعد تأكيد البيع"></button>
+              <figcaption>الفاتورة الضريبية برمز QR بعد تأكيد البيع</figcaption>
+            </figure>
+            <div class="g-tip info"><span aria-hidden="true">💡</span><p>من نافذة الفاتورة يمكنك: طباعة كاشير، طباعة A4، طباعة مباشرة، إصدار مرتجع، تعديل، أو إلغاء الفاتورة (حسب صلاحياتك). إذا اخترت عميلًا له رقم ضريبي تظهر بياناته في الفاتورة.</p></div>
+            
+          </article>
+          <article class="g-section" id="sales">
+            <h3><span class="g-num">5</span>الفواتير</h3>
+            <p class="g-intro">سجل كل فواتير البيع مع حالتها وطريقة الدفع.</p>
+            
+            <ol class="g-steps">
+              <li>استخدم حقلي التاريخ واضغط «بحث» لعرض فواتير فترة معيّنة.</li>
+              <li>يظهر لكل فاتورة: الرقم، العميل، الإجمالي، طريقة الدفع، الحالة، وحالة الإرسال لمنصة فاتورة (ZATCA).</li>
+              <li>اضغط «عرض» لفتح الفاتورة وطباعتها أو إصدار مرتجع منها، أو «تعديل» لتعديلها إن كانت صلاحيتك تسمح.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: سجل الفواتير"><img src="assets/images/guide/sales.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="سجل الفواتير"></button>
+              <figcaption>سجل الفواتير</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="returns">
+            <h3><span class="g-num">6</span>المرتجعات (إشعارات دائنة)</h3>
+            <p class="g-intro">عند إرجاع صنف من العميل يصدر البرنامج إشعارًا دائنًا مرتبطًا بالفاتورة الأصلية، ويعيد الكمية للمخزون.</p>
+            
+            <ol class="g-steps">
+              <li>افتح الفاتورة الأصلية من «الفواتير» أو بعد البيع مباشرة، واضغط زر «مرتجع».</li>
+              <li>حدّد الأصناف والكميات المرتجعة، واكتب سبب المرتجع (مطلوب).</li>
+              <li>أكّد المرتجع، فيظهر في شاشة «المرتجعات» برقم مستقل مثل <code>RET-01-000001</code> مع رقم الفاتورة الأصلية.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة المرتجعات"><img src="assets/images/guide/returns.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة المرتجعات"></button>
+              <figcaption>شاشة المرتجعات</figcaption>
+            </figure>
+            <div class="g-tip warn"><span aria-hidden="true">⚠️</span><p>بعد ربط الفرع بمنصة فاتورة (المرحلة الثانية) لا يمكن تعديل الفاتورة أو حذفها، ويكون التصحيح بإصدار مرتجع.</p></div>
+            
+          </article>
+      </section>
+
+      <section class="g-part" id="stock">
+        <div class="g-part-head"><span class="g-part-icon" aria-hidden="true">📦</span><h2>الأصناف والمخزون والمشتريات</h2></div>
+          <article class="g-section" id="products">
+            <h3><span class="g-num">7</span>المنتجات</h3>
+            <p class="g-intro">قائمة كل الأصناف بأسعار الشراء والبيع والفئة والوحدة.</p>
+            
+            <ol class="g-steps">
+              <li>اضغط <b>«+ منتج جديد»</b>.</li>
+              <li>أدخل الاسم بالعربي (مطلوب) وبالإنجليزي، والباركود إن وُجد، واختر الفئة والوحدة.</li>
+              <li>حدّد «الحد الأدنى للتنبيه»: عندما تصل الكمية إليه يظهر الصنف في تنبيهات لوحة التحكم.</li>
+              <li>أدخل سعر الشراء وسعر البيع، وأضف صورة للصنف إن كنت تستخدم البيع باللمس أو الهجين.</li>
+              <li>اضغط «حفظ». يمكنك تعديل أي صنف أو حذفه من أزرار القائمة، والبحث من الحقل أعلى الشاشة.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: قائمة المنتجات"><img src="assets/images/guide/products.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="قائمة المنتجات"></button>
+              <figcaption>قائمة المنتجات</figcaption>
+            </figure>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: نافذة إضافة منتج جديد"><img src="assets/images/guide/product-form.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="نافذة إضافة منتج جديد"></button>
+              <figcaption>نافذة إضافة منتج جديد</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="inventory">
+            <h3><span class="g-num">8</span>المخزون</h3>
+            <p class="g-intro">رصيد كل صنف في الفرع مع قيمته، وتنبيه للأصناف التي وصلت للحد الأدنى.</p>
+            
+            <ol class="g-steps">
+              <li>راجع الكمية الحالية وسعر التكلفة وسعر البيع وقيمة المخزون لكل صنف.</li>
+              <li>فعّل «تحت الحد فقط» لعرض الأصناف التي تحتاج إعادة طلب.</li>
+              <li>اضغط «تعديل» على أي صنف لتصحيح الرصيد بعد الجرد الفعلي.</li>
+              <li>صدّر المخزون إلى Excel أو PDF أو اطبعه من الأزرار أعلى الشاشة.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة المخزون"><img src="assets/images/guide/inventory.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة المخزون"></button>
+              <figcaption>شاشة المخزون</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="purchases">
+            <h3><span class="g-num">9</span>المشتريات</h3>
+            <p class="g-intro">سجّل فواتير الشراء من الموردين، فتزيد كميات المخزون تلقائيًا.</p>
+            
+            <ol class="g-steps">
+              <li>اختر المورد وتاريخ الفاتورة، وأدخل رقم فاتورة المورد.</li>
+              <li>ابحث عن الصنف بالاسم أو الباركود، وأدخل الكمية وسعر الشراء، ثم اضغط «إضافة» لكل صنف.</li>
+              <li>راجع الإجمالي قبل الضريبة والضريبة 15% والإجمالي شامل الضريبة.</li>
+              <li>اضغط «حفظ الفاتورة»، فتظهر في قائمة المشتريات أسفل الشاشة ويُحدَّث المخزون.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة المشتريات"><img src="assets/images/guide/purchases.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة المشتريات"></button>
+              <figcaption>شاشة المشتريات</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="parties">
+            <h3><span class="g-num">10</span>العملاء والموردون</h3>
+            <p class="g-intro">احفظ بيانات عملائك ومورديك لتختارهم بسرعة في البيع والشراء.</p>
+            
+            <ol class="g-steps">
+              <li>من «العملاء» اضغط «+ عميل جديد»، وأدخل الاسم والجوال والعنوان.</li>
+              <li>أدخل <b>الرقم الضريبي للعميل</b> إذا كان منشأة، ليظهر في فاتورته الضريبية.</li>
+              <li>من «الموردون» اضغط «+ مورد جديد»، وأدخل الاسم والجوال والرقم الضريبي والعنوان.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة العملاء"><img src="assets/images/guide/customers.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة العملاء"></button>
+              <figcaption>شاشة العملاء</figcaption>
+            </figure>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة الموردين"><img src="assets/images/guide/suppliers.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة الموردين"></button>
+              <figcaption>شاشة الموردين</figcaption>
+            </figure>
+            
+            
+          </article>
+      </section>
+
+      <section class="g-part" id="finance">
+        <div class="g-part-head"><span class="g-part-icon" aria-hidden="true">📈</span><h2>المصروفات والتقارير</h2></div>
+          <article class="g-section" id="expenses">
+            <h3><span class="g-num">11</span>المصروفات</h3>
+            <p class="g-intro">سجّل مصروفات المحل اليومية والشهرية لتظهر في التقارير.</p>
+            
+            <ol class="g-steps">
+              <li>اضغط <b>«+ مصروف جديد»</b>.</li>
+              <li>اختر التصنيف: إيجار، كهرباء، رواتب، نقل، صيانة، أو أخرى.</li>
+              <li>أدخل المبلغ والتاريخ ووصفًا مختصرًا، ثم اضغط «حفظ».</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: قائمة المصروفات"><img src="assets/images/guide/expenses.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="قائمة المصروفات"></button>
+              <figcaption>قائمة المصروفات</figcaption>
+            </figure>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: إضافة مصروف جديد"><img src="assets/images/guide/expense-form.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="إضافة مصروف جديد"></button>
+              <figcaption>إضافة مصروف جديد</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="reports">
+            <h3><span class="g-num">12</span>التقارير</h3>
+            <p class="g-intro">تقرير المبيعات لأي فترة، مقسّمًا حسب الأيام.</p>
+            
+            <ol class="g-steps">
+              <li>حدّد الفترة من حقلي التاريخ، واختر الفرع إن كان لديك أكثر من فرع.</li>
+              <li>اضغط «عرض»: تظهر البطاقات العلوية (عدد الفواتير، إجمالي المبيعات، الضريبة، الخصم) وجدول بمبيعات كل يوم.</li>
+              <li>صدّر التقرير إلى Excel من زر «تصدير Excel».</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: تقرير المبيعات"><img src="assets/images/guide/reports.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="تقرير المبيعات"></button>
+              <figcaption>تقرير المبيعات</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="vat">
+            <h3><span class="g-num">13</span>تقرير الضريبة (إقرار ضريبة القيمة المضافة)</h3>
+            <p class="g-intro">يجهّز البرنامج إقرار ضريبة القيمة المضافة بنفس تقسيم نموذج الإقرار، ليسهل نقله لبوابة هيئة الزكاة والضريبة والجمارك.</p>
+            
+            <ol class="g-steps">
+              <li>حدّد فترة الإقرار من حقلي التاريخ (شهرية أو ربع سنوية).</li>
+              <li>اضغط <b>«إنشاء التقرير»</b>، فيظهر قسم المبيعات وقسم المشتريات مع المبالغ والضريبة لكل بند.</li>
+              <li>اطبع التقرير أو صدّره إلى Excel.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: إقرار ضريبة القيمة المضافة"><img src="assets/images/guide/vat-report.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="إقرار ضريبة القيمة المضافة"></button>
+              <figcaption>إقرار ضريبة القيمة المضافة</figcaption>
+            </figure>
+            <div class="g-tip info"><span aria-hidden="true">💡</span><p>راجع الأرقام مع محاسبك قبل تقديم الإقرار الرسمي.</p></div>
+            
+          </article>
+      </section>
+
+      <section class="g-part" id="settings">
+        <div class="g-part-head"><span class="g-part-icon" aria-hidden="true">⚙️</span><h2>الإعدادات</h2></div>
+          <article class="g-section" id="set-branch">
+            <h3><span class="g-num">14</span>الفروع والشعار</h3>
+            <p class="g-intro">أضف فروعك وعدّل بياناتها، وارفع شعار المحل ليظهر على الفواتير.</p>
+            
+            <ol class="g-steps">
+              <li>من «الفروع» اضغط «+ إضافة فرع» أو «تعديل» على فرع موجود.</li>
+              <li>أكمل الاسم والهاتف والعنوان والرقم الضريبي (وبيانات العنوان الوطني إذا كنت ستربط بمنصة فاتورة).</li>
+              <li>من «شعار المحل» اضغط «رفع شعار» واختر صورة الشعار.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: إعدادات الفروع والشعار"><img src="assets/images/guide/set-branch.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="إعدادات الفروع والشعار"></button>
+              <figcaption>إعدادات الفروع والشعار</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="set-tax">
+            <h3><span class="g-num">15</span>إعدادات الضريبة</h3>
+            
+            
+            <ol class="g-steps">
+              <li>النسبة الافتراضية لضريبة القيمة المضافة 15%، ويمكن تغييرها حسب نظام بلدك.</li>
+              <li>اختر الدولة أو النظام الضريبي: السعودية (ZATCA)، الإمارات (FTA)، أو أخرى.</li>
+              <li>حدّد هل تُفعَّل الضريبة تلقائيًا على المنتجات الجديدة، ثم اضغط «حفظ إعدادات الضريبة».</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: إعدادات الضريبة"><img src="assets/images/guide/set-tax.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="إعدادات الضريبة"></button>
+              <figcaption>إعدادات الضريبة</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="set-users">
+            <h3><span class="g-num">16</span>المستخدمون والصلاحيات</h3>
+            <p class="g-intro">أنشئ حسابًا لكل موظف، وحدّد ما يسمح له به كل دور.</p>
+            
+            <ol class="g-steps">
+              <li>اضغط «+ مستخدم جديد»، وأدخل الاسم والبريد وكلمة المرور، واختر الدور (مدير فرع، كاشير، محاسب) والفرع.</li>
+              <li>من «صلاحيات الموظفين حسب الدور» فعّل أو ألغِ: الخصم، تعديل السعر أثناء البيع، المرتجع، إلغاء فاتورة، تعديل أو حذف فاتورة، إدارة الأصناف والمخزون، المشتريات، والمصروفات.</li>
+              <li>اضغط «حفظ الصلاحيات». مدير النظام يملك كل الصلاحيات دائمًا.</li>
+              <li>غيّر كلمة مرورك من قسم «تغيير كلمة المرور» أسفل الشاشة.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: المستخدمون وصلاحيات الأدوار"><img src="assets/images/guide/set-users.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="المستخدمون وصلاحيات الأدوار"></button>
+              <figcaption>المستخدمون وصلاحيات الأدوار</figcaption>
+            </figure>
+            <div class="g-tip info"><span aria-hidden="true">💡</span><p>في نسخة الشبكة تصل الصلاحيات لكل أجهزة الكاشير وتُطبَّق حتى أثناء انقطاع الاتصال.</p></div>
+            
+          </article>
+          <article class="g-section" id="set-business">
+            <h3><span class="g-num">17</span>النشاط والأصناف</h3>
+            
+            
+            <ol class="g-steps">
+              <li>غيّر نوع النشاط أو أضف أصناف نشاط آخر من «تطبيق النشاط وإضافة أصنافه الافتراضية»، دون حذف أصنافك الحالية.</li>
+              <li>إذا أضفت نشاطًا بالخطأ احذف أصنافه الافتراضية. الأصناف التي عليها حركة أو أضفتها بنفسك لا تُحذف.</li>
+              <li>أدِر فئات الأصناف (إضافة، تعديل، حذف)، وعدّل الأسعار بسرعة من جدول «الأصناف (تعديل سريع)».</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: النشاط والأصناف"><img src="assets/images/guide/set-business.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="النشاط والأصناف"></button>
+              <figcaption>النشاط والأصناف</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="set-printing">
+            <h3><span class="g-num">18</span>الطباعة</h3>
+            
+            
+            <ol class="g-steps">
+              <li>اختر نوع الطباعة الافتراضي: كاشير حراري 80 مم، أو 58 مم، أو ورق A4.</li>
+              <li>حدّد طابعة الكاشير وطابعة A4، وطريقة الطباعة: مباشرة بدون نافذة (أسرع) أو عرض نافذة الطباعة أولًا.</li>
+              <li>اختر ما يحدث بعد البيع: عرض الفاتورة فقط، أو طباعة تلقائية مع العرض.</li>
+              <li>فعّل عرض الشعار في فاتورة الكاشير، واكتب نصًا يظهر أسفل الفاتورة، ثم اضغط «حفظ» وجرّب «طباعة تجريبية».</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: إعدادات الطباعة"><img src="assets/images/guide/set-printing.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="إعدادات الطباعة"></button>
+              <figcaption>إعدادات الطباعة</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="set-posmode">
+            <h3><span class="g-num">19</span>وضع شاشة البيع</h3>
+            <p class="g-intro">يُحفظ لكل جهاز على حدة، فيمكن أن يعمل كاشير باللمس وآخر بالباركود.</p>
+            
+            <ol class="g-steps">
+              <li><b>البيع التقليدي:</b> بحث باسم الصنف أو الباركود وإضافته للفاتورة.</li>
+              <li><b>البيع باللمس:</b> صور المنتجات حسب الفئات، لمسة واحدة للإضافة، وأزرار كبيرة لشاشات اللمس.</li>
+              <li><b>البيع الهجين:</b> صور المنتجات مع الفاتورة في نفس الشاشة، مع البحث بالاسم والباركود.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: اختيار وضع شاشة البيع"><img src="assets/images/guide/set-posmode.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="اختيار وضع شاشة البيع"></button>
+              <figcaption>اختيار وضع شاشة البيع</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="set-zatca">
+            <h3><span class="g-num">20</span>الربط مع منصة فاتورة (ZATCA)</h3>
+            <p class="g-intro">قبل الربط يعمل الفرع كالمعتاد بفواتير المرحلة الأولى برمز QR. بعد الربط تُرسَل كل فاتورة ومرتجع إلى منصة فاتورة تلقائيًا.</p>
+            
+            <ol class="g-steps">
+              <li>أكمل بيانات العنوان الوطني والرقم الضريبي للفرع أولًا من «الفروع».</li>
+              <li>اختر الفرع والبيئة: Sandbox (تجريبية)، أو Simulation (محاكاة)، أو Production (فعلية).</li>
+              <li>اتبع خطوات التأهيل في الشاشة، وأدخل رمز OTP الذي تحصل عليه من بوابة فاتورة.</li>
+              <li>بعد إصدار شهادة الإنتاج يبدأ الإرسال التلقائي، وتظهر حالة كل فاتورة في سجل «الفواتير».</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: الربط مع منصة فاتورة"><img src="assets/images/guide/set-zatca.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="الربط مع منصة فاتورة"></button>
+              <figcaption>الربط مع منصة فاتورة</figcaption>
+            </figure>
+            <div class="g-tip warn"><span aria-hidden="true">⚠️</span><p>بعد الربط الفعلي لا يمكن تعديل الفاتورة أو إلغاؤها أو حذفها، والتصحيح يكون بإصدار مرتجع (إشعار دائن).</p></div>
+            
+          </article>
+          <article class="g-section" id="set-license">
+            <h3><span class="g-num">21</span>الترخيص</h3>
+            
+            
+            <ol class="g-steps">
+              <li>اعرض حالة الترخيص وتاريخ البدء والانتهاء والأيام المتبقية.</li>
+              <li>انسخ «معرّف الجهاز» وأرسله لنا عبر واتساب لطلب التفعيل أو التجديد.</li>
+              <li>الصق كود التفعيل الذي يصلك في خانة «كود التفعيل من المالك» واضغط تفعيل.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة الترخيص"><img src="assets/images/guide/set-license.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة الترخيص"></button>
+              <figcaption>شاشة الترخيص</figcaption>
+            </figure>
+            
+            
+          </article>
+      </section>
+
+      <section class="g-part g-part-hl" id="network">
+        <div class="g-part-head"><span class="g-part-icon" aria-hidden="true">🖧</span><h2>نسخة الشبكة (عدة أجهزة)</h2></div>
+          <article class="g-section" id="net-how">
+            <h3><span class="g-num">22</span>كيف تعمل نسخة الشبكة؟</h3>
+            <p class="g-intro">جهاز واحد يكون <b>جهاز المدير</b>، وبقية الأجهزة <b>أجهزة كاشير</b> مربوطة به على شبكة المحل المحلية (نفس الراوتر).</p>
+            <div class="g-diagram" aria-hidden="true">
+              <div class="gd-node"><span>🖥️</span><b>كاشير 1</b></div>
+              <div class="gd-node"><span>🖥️</span><b>كاشير 2</b></div>
+              <div class="gd-node hub"><span>🗄️</span><b>جهاز المدير</b><small>الأصناف · الأسعار · المستخدمون</small></div>
+              <div class="gd-node"><span>🖥️</span><b>كاشير 3</b></div>
+              <div class="gd-node more"><span>＋</span><b>المزيد</b></div>
+            </div>
+            <ol class="g-steps">
+              <li><b>جهاز المدير</b> هو المرجع: تُدار منه الأصناف والأسعار والمستخدمون والصلاحيات والمخزون، وتصل لكل الكاشيرات خلال ثوانٍ.</li>
+              <li><b>كل كاشير يبيع من بياناته المحلية</b>، فإذا انقطعت الشبكة يستمر البيع بشكل طبيعي، وتُرسَل الفواتير لجهاز المدير تلقائيًا عند عودة الاتصال بدون تكرار.</li>
+              <li><b>لكل جهاز تسلسل فواتير خاص</b>، مثل <code>INV-01-0001-000001</code> (الفرع ثم الجهاز ثم التسلسل)، فلا يتكرر رقم بين جهازين.</li>
+              <li>على جهاز الكاشير تكون الأصناف والأسعار <b>للقراءة فقط</b>، وتُعدَّل من جهاز المدير.</li>
+            </ol>
+            
+            <div class="g-tip info"><span aria-hidden="true">💡</span><p>كل الأجهزة يجب أن تكون على نفس شبكة المحل. نسخة الشبكة تعمل أيضًا كجهاز مستقل إذا لم تفعّل وضع المدير.</p></div>
+            
+          </article>
+          <article class="g-section" id="net-hub">
+            <h3><span class="g-num">23</span>الخطوة 1: تفعيل جهاز المدير</h3>
+            
+            
+            <ol class="g-steps">
+              <li>ثبّت نسخة الشبكة على الجهاز الرئيسي، وأكمل الإعداد الأولي (النشاط والفرع) وأضف أصنافك.</li>
+              <li>افتح: الإعدادات ← <b>الأجهزة والمزامنة</b>. يظهر أن الجهاز يعمل كجهاز مستقل.</li>
+              <li>في بطاقة «تفعيل كجهاز مدير» اترك منفذ الشبكة الافتراضي (3580)، واضغط <b>«تفعيل كجهاز مدير»</b> ثم أكّد.</li>
+              <li>تظهر حالة «يستقبل الأجهزة» و<b>العنوان</b> الذي ستُدخله في أجهزة الكاشير (مثل <code>192.168.1.10:3580</code>).</li>
+              <li>اضغط <b>«إنشاء رمز ربط»</b>: يظهر رمز من 6 أرقام صالح لمدة 10 دقائق ولمرة واحدة. أنشئ رمزًا جديدًا لكل كاشير.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة الأجهزة والمزامنة قبل التفعيل: خيارا «جهاز مدير» و«ربط كجهاز كاشير»"><img src="assets/images/guide/net-standalone.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة الأجهزة والمزامنة قبل التفعيل: خيارا «جهاز مدير» و«ربط كجهاز كاشير»"></button>
+              <figcaption>شاشة الأجهزة والمزامنة قبل التفعيل: خيارا «جهاز مدير» و«ربط كجهاز كاشير»</figcaption>
+            </figure>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: جهاز المدير بعد التفعيل مع رمز الربط"><img src="assets/images/guide/net-hub-pair.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="جهاز المدير بعد التفعيل مع رمز الربط"></button>
+              <figcaption>جهاز المدير بعد التفعيل مع رمز الربط</figcaption>
+            </figure>
+            <div class="g-tip warn"><span aria-hidden="true">⚠️</span><p>إذا لم يتصل جهاز الكاشير، اسمح للبرنامج في جدار حماية ويندوز (Windows Firewall) على جهاز المدير.</p></div>
+            
+          </article>
+          <article class="g-section" id="net-pair">
+            <h3><span class="g-num">24</span>الخطوة 2: ربط جهاز الكاشير</h3>
+            
+            
+            <ol class="g-steps">
+              <li>ثبّت نسخة الشبكة على جهاز الكاشير.</li>
+              <li>افتح: الإعدادات ← <b>الأجهزة والمزامنة</b> ← بطاقة «ربط كجهاز كاشير».</li>
+              <li>أدخل <b>عنوان جهاز المدير</b> و<b>رمز الربط</b> واسمًا للجهاز (مثل: كاشير 1)، ثم اضغط «ربط بجهاز المدير».</li>
+              <li>تنتقل بيانات جهاز المدير (الأصناف، الأسعار، المستخدمون) تلقائيًا، ثم سجّل الدخول بحساب من جهاز المدير.</li>
+              <li>تظهر حالة الجهاز «متصل» مع رقمه (مثل <code>POS-0001</code>)، وشارة خضراء أسفل القائمة: «متصل ومتزامن».</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: جهاز الكاشير بعد الربط: متصل ومتزامن"><img src="assets/images/guide/net-pos-status.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="جهاز الكاشير بعد الربط: متصل ومتزامن"></button>
+              <figcaption>جهاز الكاشير بعد الربط: متصل ومتزامن</figcaption>
+            </figure>
+            <div class="g-tip warn"><span aria-hidden="true">⚠️</span><p>الربط يستبدل بيانات جهاز الكاشير ببيانات جهاز المدير. اربط الجهاز قبل البدء بالبيع عليه.</p></div>
+            
+          </article>
+          <article class="g-section" id="net-devices">
+            <h3><span class="g-num">25</span>إدارة أجهزة الكاشير</h3>
+            
+            
+            <ol class="g-steps">
+              <li>من شاشة «الأجهزة والمزامنة» على جهاز المدير يظهر جدول <b>أجهزة الكاشير</b>.</li>
+              <li>لكل جهاز: الرقم، الاسم، الحالة (متصل أو غير متصل)، المستخدم الحالي، آخر اتصال، العمليات بانتظار الإرسال، فواتير اليوم، مبيعات اليوم، وآخر خطأ.</li>
+              <li>اضغط «إلغاء الربط» لفصل أي جهاز لم تعد تستخدمه.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: جدول أجهزة الكاشير على جهاز المدير"><img src="assets/images/guide/net-hub-devices.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="جدول أجهزة الكاشير على جهاز المدير"></button>
+              <figcaption>جدول أجهزة الكاشير على جهاز المدير</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="net-monitor">
+            <h3><span class="g-num">26</span>مراقبة الأجهزة والتحكم عن بُعد</h3>
+            <p class="g-intro">بعد تفعيل وضع المدير تظهر في القائمة الجانبية شاشة <b>«مراقبة الأجهزة»</b>.</p>
+            
+            <ol class="g-steps">
+              <li>البطاقات العلوية: إجمالي المبيعات، المرتجعات، الملغاة، الصافي، وعدد الأجهزة المتصلة لكل الأجهزة معًا.</li>
+              <li>جدول الأجهزة يعرض مبيعات وفواتير ومرتجعات كل جهاز، ويمكنك تغيير الفترة من حقلي التاريخ.</li>
+              <li><b>التحكم عن بُعد</b> لكل كاشير: 🔒 قفل الجهاز، ⛔ إيقاف البيع، 🔄 طلب مزامنة، 📨 إرسال رسالة، 🚪 تسجيل خروج المستخدم.</li>
+              <li>عند القفل تظهر على شاشة الكاشير رسالة «هذا الجهاز مقفل من جهاز المدير»، والبيانات محفوظة ولا تضيع، وتفتحه من نفس الشاشة.</li>
+              <li>يصلك تنبيه إذا انقطع أي جهاز عن الشبكة لأكثر من دقيقة.</li>
+            </ol>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة مراقبة الأجهزة"><img src="assets/images/guide/net-monitor.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة مراقبة الأجهزة"></button>
+              <figcaption>شاشة مراقبة الأجهزة</figcaption>
+            </figure>
+            <figure class="g-shot">
+              <button type="button" class="g-shot-btn" aria-label="تكبير الصورة: شاشة جهاز الكاشير بعد قفله من جهاز المدير"><img src="assets/images/guide/net-locked.jpg" width="1280" height="724" loading="lazy" decoding="async" alt="شاشة جهاز الكاشير بعد قفله من جهاز المدير"></button>
+              <figcaption>شاشة جهاز الكاشير بعد قفله من جهاز المدير</figcaption>
+            </figure>
+            
+            
+          </article>
+          <article class="g-section" id="net-zatca">
+            <h3><span class="g-num">27</span>فاتورة (ZATCA) في نسخة الشبكة</h3>
+            
+            
+            <ol class="g-steps">
+              <li>كل جهاز كاشير يوقّع فواتيره ويطبع رمز QR لحظة البيع <b>بدون إنترنت</b>.</li>
+              <li>جهاز المدير يتولى إبلاغ منصة فاتورة بالفواتير من كل الأجهزة حسب جدول تحدده (كل ساعة افتراضيًا)، مع زر «إرسال الآن».</li>
+              <li>أي فاتورة يمر عليها 20 ساعة تُرسَل فورًا مهما كان الجدول، مع تنبيه إذا تعذّر الإرسال.</li>
+              <li>تأهيل أجهزة الكاشير لمنصة فاتورة يتم <b>عن بُعد من جهاز المدير</b> بإدخال رمز OTP، ولا يحتاج الكاشير اتصالًا بالإنترنت.</li>
+            </ol>
+            
+            <div class="g-tip info"><span aria-hidden="true">💡</span><p>تجد قسم «فاتورة (ZATCA) — الإبلاغ وتأهيل الأجهزة» أسفل شاشة مراقبة الأجهزة.</p></div>
+            
+          </article>
+          <article class="g-section" id="net-trouble">
+            <h3><span class="g-num">28</span>حل المشكلات الشائعة</h3>
+            
+            
+            
+            
+            
+            <div class="g-faq">
+              <details><summary>جهاز الكاشير لا يتصل بجهاز المدير</summary><p>تأكد أن الجهازين على نفس شبكة المحل، وأن العنوان مكتوب بالكامل مع المنفذ (مثل 192.168.1.10:3580)، واسمح للبرنامج في جدار حماية ويندوز على جهاز المدير.</p></details>
+              <details><summary>رمز الربط لا يعمل</summary><p>الرمز صالح لمدة 10 دقائق ولمرة واحدة فقط. أنشئ رمزًا جديدًا من جهاز المدير وأدخله مباشرة.</p></details>
+              <details><summary>انقطعت الشبكة أثناء البيع</summary><p>لا مشكلة: الكاشير يكمل البيع من بياناته المحلية، وتظهر الشارة «غير متصل — البيع مستمر محليًا». عند عودة الاتصال تُرسَل الفواتير تلقائيًا.</p></details>
+              <details><summary>لا أستطيع تعديل سعر صنف على جهاز الكاشير</summary><p>هذا طبيعي: الأصناف والأسعار تُدار من جهاز المدير فقط، وتصل للكاشيرات خلال ثوانٍ.</p></details>
+              <details><summary>يظهر رقم في «بانتظار الإرسال»</summary><p>هي عمليات لم تصل لجهاز المدير بعد. اضغط «مزامنة الآن» على جهاز الكاشير، أو «مزامنة» من شاشة المراقبة.</p></details>
+            </div>
+          </article>
+      </section>
+
+      <section class="g-end">
+        <h2>هل تحتاج مساعدة إضافية؟</h2>
+        <p>فريقنا جاهز للرد على أسئلتك ومساعدتك في تشغيل البرنامج.</p>
+        <a class="btn btn-primary" data-whatsapp-link href="index.html#contact" target="_blank" rel="noopener">تواصل معنا عبر واتساب <span>↗</span></a>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="lightbox" id="lightbox" aria-label="عارض الصور">
+    <button type="button" class="lb-close" data-lb="close" aria-label="إغلاق">✕</button>
+    <button type="button" class="lb-nav lb-prev" data-lb="prev" aria-label="الصورة السابقة">‹</button>
+    <figure class="lb-figure"><img class="lb-img" alt=""><figcaption class="lb-cap"></figcaption></figure>
+    <button type="button" class="lb-nav lb-next" data-lb="next" aria-label="الصورة التالية">›</button>
+  </dialog>
+
+  <a class="wa-float" data-whatsapp-link href="index.html#contact" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A12.9 12.9 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.62c-2.03 0-4-.55-5.73-1.580l-.41-.24-3.960 1.03 1.06-3.86-.27-.4A10.57 10.57 0 0 1 5.4 16c0-5.86 4.77-10.620 10.640-10.620 5.860 0 10.600 4.760 10.600 10.620 0 5.860-4.740 10.620-10.600 10.620Zm5.83-7.950c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.21-.18-.32-.02-.5.14-.65.15-.14.32-.37.48-.56.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.3.32-1.12 1.09-1.12 2.66 0 1.57 1.14 3.08 1.3 3.3.16.2 2.25 3.43 5.44 4.81.76.33 1.35.52 1.81.67.76.24 1.46.2 2 .12.62-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37Z"/></svg>
+    <span class="wa-float-label">تواصل معنا</span>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">K</span><span class="brand-copy"><strong>KARAJA</strong><small>ERP SYSTEM</small></span></a>
+      <p>© <span id="currentYear"></span> KARAJA ERP. جميع الحقوق محفوظة.</p>
+      <a href="#top" class="back-top">العودة للأعلى ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

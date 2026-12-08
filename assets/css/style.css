@@ -353,3 +353,13 @@ button{font:inherit}
 .main-nav a{white-space:nowrap}
 @media(min-width:701px) and (max-width:1240px){.main-nav{gap:18px;font-size:12.5px}.main-nav a[href="#modules"],.main-nav a[href="#why-us"]{display:none}}
 @media(min-width:701px) and (max-width:900px){.main-nav{gap:12px;font-size:12px}.main-nav a[href="#faq"]{display:none}.nav-cta{padding:8px 12px}}
+
+/* User guide links */
+.nav-guide{color:#0874ae!important;font-weight:800}
+.guide-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:13px;font-weight:800;color:var(--blue);background:#eaf7fd;border:1px solid #cfe6f2;border-radius:10px;padding:8px 14px;transition:background .2s ease}
+.guide-link:hover{background:#dff2fc}
+.net-guide-cta{text-align:center;margin-top:26px}
+.net-guide-cta .btn-white{color:var(--blue)}
+.faq-list a{color:var(--blue);font-weight:800;text-decoration:underline}
+@media(min-width:701px) and (max-width:1240px){.main-nav a[href="#screens"]{display:none}}
+@media(min-width:701px) and (max-width:1000px){.main-nav a[href="#video"]{display:none}}
