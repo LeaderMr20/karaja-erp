@@ -42,10 +42,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=17">
-  <script defer src="assets/js/config.js?v=17"></script>
-  <script defer src="assets/js/i18n.js?v=17"></script>
-  <script defer src="assets/js/main.js?v=17"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=18">
+  <script defer src="assets/js/config.js?v=18"></script>
+  <script defer src="assets/js/analytics.js?v=18"></script>
+  <script defer src="assets/js/i18n.js?v=18"></script>
+  <script defer src="assets/js/main.js?v=18"></script>
 </head>
 <body>
   <div class="announcement">
@@ -344,15 +345,16 @@
           <p data-i18n="sText">سواء كان لديك متجر أو مطعم أو صيدلية أو منشأة خدمات، يتكيّف KARAJA ERP مع طبيعة نشاطك.</p>
         </div>
         <div class="sector-grid">
-          <div class="sector-card"><span class="sector-icon" aria-hidden="true">🛒</span><b data-i18n="s1">المتاجر والأسواق</b></div>
-          <div class="sector-card"><span class="sector-icon" aria-hidden="true">🍽️</span><b data-i18n="s2">المطاعم والمقاهي</b></div>
-          <div class="sector-card"><span class="sector-icon" aria-hidden="true">💊</span><b data-i18n="s3">الصيدليات والمستشفيات</b></div>
+          <a class="sector-card" href="pos-supermarket.html"><span class="sector-icon" aria-hidden="true">🛒</span><b data-i18n="s1">المتاجر والأسواق</b></a>
+          <a class="sector-card" href="pos-restaurant.html"><span class="sector-icon" aria-hidden="true">🍽️</span><b data-i18n="s2">المطاعم والمقاهي</b></a>
+          <a class="sector-card" href="pos-pharmacy.html"><span class="sector-icon" aria-hidden="true">💊</span><b data-i18n="s3">الصيدليات والمستشفيات</b></a>
           <div class="sector-card"><span class="sector-icon" aria-hidden="true">🩺</span><b data-i18n="s4">المراكز الطبية والعيادات</b></div>
           <div class="sector-card"><span class="sector-icon" aria-hidden="true">🏪</span><b data-i18n="s5">المحلات والخدمات العامة</b></div>
           <div class="sector-card"><span class="sector-icon" aria-hidden="true">🏗️</span><b data-i18n="s6">المقاولات والإنشاءات</b></div>
-          <div class="sector-card"><span class="sector-icon" aria-hidden="true">✦</span><b data-i18n="s7">والأنشطة التجارية الأخرى</b></div>
+          <a class="sector-card" href="pos-mobile-shop.html"><span class="sector-icon" aria-hidden="true">📱</span><b data-i18n="s7">الجوالات والصيانة والكمبيوتر</b></a>
           <a class="sector-card sector-cta" data-whatsapp-link href="#contact" target="_blank" rel="noopener"><span class="sector-icon" aria-hidden="true">💬</span><b data-i18n="s8">نشاطك غير موجود؟ اسألنا</b></a>
         </div>
+        <p class="sector-hint" data-i18n="sHint">اضغط على نشاطك لصفحة مخصصة بمميزاته وأسئلته الشائعة.</p>
       </div>
     </section>
 
@@ -486,6 +488,7 @@
       <a class="brand footer-brand" href="#top"><span class="brand-mark">K</span><span class="brand-copy"><strong>KARAJA</strong><small>ERP SYSTEM</small></span></a>
       <p>© <span id="currentYear"></span> KARAJA ERP. <span data-i18n="rights">جميع الحقوق محفوظة.</span></p>
       <a href="guide.html" class="back-top" data-i18n="footGuide">📘 دليل الاستخدام</a>
+      <a href="privacy.html" class="back-top" data-i18n="footPrivacy">سياسة الخصوصية</a>
       <a href="#top" class="back-top" data-i18n="backTop">العودة للأعلى ↑</a>
     </div>
   </footer>

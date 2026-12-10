@@ -5,5 +5,7 @@
 window.KARAJA_CONFIG = {
   demoUrl: "https://drive.google.com/uc?export=download&id=18-2imizjm1sXitnvryO1qAdh4g-kh0l8",
   whatsappNumber: "966543717265",
-  companyName: "التقنية المرنة لنظم المعلومات"
+  companyName: "التقنية المرنة لنظم المعلومات",
+  // معرّف Google Analytics (مثال: "G-ABC123XYZ"). اتركه فارغًا لإيقاف القياس.
+  analyticsId: ""
 };

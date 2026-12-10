@@ -363,3 +363,10 @@ button{font:inherit}
 .faq-list a{color:var(--blue);font-weight:800;text-decoration:underline}
 @media(min-width:701px) and (max-width:1240px){.main-nav a[href="#screens"]{display:none}}
 @media(min-width:701px) and (max-width:1000px){.main-nav a[href="#video"]{display:none}}
+
+/* Sector cards that link to dedicated pages */
+a.sector-card:not(.sector-cta){position:relative}
+a.sector-card:not(.sector-cta)::after{content:"←";position:absolute;top:12px;inset-inline-end:14px;font-size:14px;color:#9bbdd1;transition:color .2s ease,transform .2s ease}
+[dir="ltr"] a.sector-card:not(.sector-cta)::after{content:"→"}
+a.sector-card:not(.sector-cta):hover::after{color:var(--blue)}
+.sector-hint{text-align:center;margin:18px 0 0;font-size:13px;color:var(--muted)}
