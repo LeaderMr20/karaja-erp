@@ -7,5 +7,5 @@ window.KARAJA_CONFIG = {
   whatsappNumber: "966543717265",
   companyName: "التقنية المرنة لنظم المعلومات",
   // معرّف Google Analytics (مثال: "G-ABC123XYZ"). اتركه فارغًا لإيقاف القياس.
-  analyticsId: ""
+  analyticsId: "GTM-WG4FT3RT"
 };
