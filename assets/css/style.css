@@ -393,3 +393,5 @@ a.sector-card:not(.sector-cta):hover::after{color:var(--blue)}
 @keyframes tryRing{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.18)}}
 @media(max-width:700px){.try-bubble{bottom:16px;inset-inline-start:12px}.try-bubble-link,[dir="rtl"] .try-bubble-link{padding:7px 14px 7px 8px;gap:9px}[dir="rtl"] .try-bubble-link{padding:7px 8px 7px 14px}.try-bubble-icon{width:34px;height:34px;font-size:17px}.try-bubble-text b{font-size:13px}.try-bubble-text small{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.try-bubble-link,.try-bubble-link::before{animation:none!important}}
+.try-bubble-close{top:-10px;inset-inline-end:-10px}
+@media(max-width:700px){[dir="rtl"] .try-bubble-link{padding:7px 8px 7px 22px}.try-bubble-link{padding:7px 22px 7px 8px}}
