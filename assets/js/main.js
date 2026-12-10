@@ -248,6 +248,50 @@
     });
   }
 
+  /* ---------------- "Try it free" bubble ---------------- */
+  // Shows after the hero, hides near the network section / footer, can be dismissed for the session.
+  const bubble = document.getElementById("tryBubble");
+  if (bubble) {
+    const KEY = "karajaTryClosed";
+    let closed = false;
+    try { closed = sessionStorage.getItem(KEY) === "1"; } catch (e) {}
+    const hero = document.querySelector(".hero");
+    const avoid = [document.getElementById("network"), document.querySelector(".site-footer")].filter(Boolean);
+    const inView = new Set();
+    let pastHero = false;
+
+    const update = () => {
+      const show = !closed && pastHero && inView.size === 0;
+      if (show && bubble.hidden) { bubble.hidden = false; requestAnimationFrame(() => bubble.classList.add("show")); }
+      else if (!show && !bubble.hidden) {
+        bubble.classList.remove("show");
+        setTimeout(() => { if (!bubble.classList.contains("show")) bubble.hidden = true; }, 350);
+      }
+    };
+
+    if ("IntersectionObserver" in window) {
+      if (hero) new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; update(); }).observe(hero);
+      else pastHero = true;
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => (e.isIntersecting ? inView.add(e.target) : inView.delete(e.target)));
+        update();
+      }, { threshold: 0.05 });
+      avoid.forEach((el) => io.observe(el));
+    }
+
+    document.getElementById("tryBubbleClose")?.addEventListener("click", () => {
+      closed = true;
+      try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
+      update();
+    });
+
+    // A small attention nudge every few seconds while visible.
+    setInterval(() => {
+      if (bubble.hidden) return;
+      bubble.classList.remove("nudge"); void bubble.offsetWidth; bubble.classList.add("nudge");
+    }, 7000);
+  }
+
   /* ---------------- Misc ---------------- */
   const year = document.getElementById("currentYear");
   if (year) year.textContent = new Date().getFullYear();
