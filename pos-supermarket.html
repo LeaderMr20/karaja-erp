@@ -20,11 +20,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=18">
-  <link rel="stylesheet" href="assets/css/pages.css?v=18">
-  <script defer src="assets/js/config.js?v=19"></script>
-  <script defer src="assets/js/analytics.js?v=19"></script>
-  <script defer src="assets/js/pages.js?v=18"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=22">
+  <link rel="stylesheet" href="assets/css/pages.css?v=22">
+  <script defer src="assets/js/config.js?v=22"></script>
+  <script defer src="assets/js/analytics.js?v=22"></script>
+  <script defer src="assets/js/pages.js?v=22"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل يعمل البرنامج بالباركود؟","acceptedAnswer":{"@type":"Answer","text":"نعم، ابحث بالاسم أو امسح الباركود من شاشة نقطة البيع، ويمكن إدخال الباركود لكل صنف عند إضافته."}},{"@type":"Question","name":"عندي أكثر من كاشير، أي نسخة أحمّل؟","acceptedAnswer":{"@type":"Answer","text":"حمّل نسخة الشبكة: ثبّتها على جهاز المدير وعلى كل كاشير، ثم اربط الكاشيرات برمز ربط من جهاز المدير."}},{"@type":"Question","name":"ماذا يحدث إذا انقطع الإنترنت أو الشبكة؟","acceptedAnswer":{"@type":"Answer","text":"البيع يستمر على كل جهاز كاشير بشكل طبيعي، وتُرسل الفواتير لجهاز المدير تلقائيًا عند عودة الاتصال."}},{"@type":"Question","name":"هل الفاتورة متوافقة مع هيئة الزكاة والضريبة والجمارك؟","acceptedAnswer":{"@type":"Answer","text":"يصدر البرنامج فاتورة ضريبية برمز QR، ويدعم الربط بمنصة فاتورة (المرحلة الثانية) من الإعدادات."}}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KARAJA ERP","item":"https://leadermr20.github.io/karaja-erp/"},{"@type":"ListItem","position":2,"name":"السوبرماركت والبقالات","item":"https://leadermr20.github.io/karaja-erp/pos-supermarket.html"}]}</script>
 </head>
@@ -51,10 +51,10 @@
           <h1>برنامج كاشير ومحاسبة <span>للسوبرماركت والبقالات</span></h1>
           <p class="p-lead">بيع سريع بالباركود، مخزون محدّث لحظة بلحظة، وفواتير ضريبية جاهزة. وعندما يزدحم المحل، اربط عدة أجهزة كاشير بجهاز مدير واحد، والبيع لا يتوقف حتى لو انقطعت الشبكة.</p>
           <div class="p-actions">
-          <a class="btn btn-primary" data-net-link href="https://drive.google.com/uc?export=download&amp;id=1pBf1sKID04ILD1vKRkb6cPQDBypj4Ro5" target="_blank" rel="noopener">تحميل نسخة الشبكة <span>←</span></a>
-          <a class="btn btn-ghost" data-demo-link href="https://drive.google.com/uc?export=download&amp;id=18-2imizjm1sXitnvryO1qAdh4g-kh0l8" target="_blank" rel="noopener">النسخة المفردة (جهاز واحد)</a>
+          <a class="btn btn-primary" data-net-link href="https://drive.google.com/uc?export=download&amp;id=1pBf1sKID04ILD1vKRkb6cPQDBypj4Ro5" target="_blank" rel="noopener">تحميل البرنامج مجانًا <span>←</span></a>
+          <a class="btn btn-ghost" href="guide.html">📘 دليل الاستخدام</a>
           </div>
-          <p class="p-note">لويندوز · مجاني للتجربة · قد يعرض Google Drive تنبيهًا قبل التحميل، اضغط «تنزيل على أي حال».</p>
+          <p class="p-note">لويندوز · أحدث إصدار · 80 ميجابايت · نفس البرنامج لجهاز واحد أو لعدة أجهزة على الشبكة. قد يعرض Google Drive تنبيهًا قبل التحميل، اضغط «تنزيل على أي حال».</p>
         </div>
         <figure class="p-hero-shot"><img src="assets/images/guide/pos.jpg" width="1280" height="724" alt="شاشة نقطة البيع في KARAJA ERP"></figure>
       </div>
@@ -135,6 +135,14 @@
       </div>
     </section>
   </main>
+
+  <div class="try-bubble" id="tryBubble" hidden>
+    <a class="try-bubble-link" data-net-link href="https://drive.google.com/uc?export=download&amp;id=1pBf1sKID04ILD1vKRkb6cPQDBypj4Ro5" target="_blank" rel="noopener">
+      <span class="try-bubble-icon" aria-hidden="true">⬇</span>
+      <span class="try-bubble-text"><b>جرّبه الآن مجانًا</b><small>تحميل البرنامج · ويندوز</small></span>
+    </a>
+    <button type="button" class="try-bubble-close" id="tryBubbleClose" aria-label="إخفاء">✕</button>
+  </div>
 
   <a class="wa-float" data-whatsapp-link href="index.html#contact" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">
     <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.74A12.9 12.9 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.62c-2.03 0-4-.55-5.73-1.58l-.41-.24-3.96 1.03 1.06-3.86-.27-.4A10.57 10.57 0 0 1 5.4 16c0-5.86 4.77-10.62 10.64-10.62 5.86 0 10.6 4.76 10.6 10.62 0 5.86-4.74 10.62-10.6 10.62Zm5.83-7.95c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.21-.18-.32-.02-.5.14-.65.15-.14.32-.37.48-.56.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.3.32-1.12 1.09-1.12 2.66 0 1.57 1.14 3.08 1.3 3.3.16.2 2.25 3.43 5.44 4.81.76.33 1.35.52 1.81.67.76.24 1.46.2 2 .12.62-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37Z"/></svg>
