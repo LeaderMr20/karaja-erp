@@ -121,10 +121,11 @@
   counterCall("get", "downloads").then((v) => showCount("downloads", v));
 
   // Every download (single or network edition) adds to the total; the network edition is also counted on its own.
-  document.querySelectorAll("[data-demo-link], [data-net-link]").forEach((link) => {
+  document.querySelectorAll("[data-demo-link], [data-net-link], [data-pos-link]").forEach((link) => {
     link.addEventListener("click", () => {
       counterCall("hit", "downloads").then((v) => showCount("downloads", v));
       if (link.hasAttribute("data-net-link")) counterCall("hit", "downloads_net");
+      if (link.hasAttribute("data-pos-link")) counterCall("hit", "downloads_pos");
     });
   });
 

@@ -54,7 +54,7 @@
     }, 7000);
   }
 
-  document.querySelectorAll("[data-demo-link], [data-net-link]").forEach((a) => {
-    a.addEventListener("click", () => { hit("downloads"); if (a.hasAttribute("data-net-link")) hit("downloads_net"); });
+  document.querySelectorAll("[data-demo-link], [data-net-link], [data-pos-link]").forEach((a) => {
+    a.addEventListener("click", () => { hit("downloads"); if (a.hasAttribute("data-net-link")) hit("downloads_net"); if (a.hasAttribute("data-pos-link")) hit("downloads_pos"); });
   });
 })();
