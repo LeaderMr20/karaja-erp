@@ -413,3 +413,10 @@ a.sector-card:not(.sector-cta):hover::after{color:var(--blue)}
 @media(max-width:900px){.pos-features{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.pos-features{grid-template-columns:1fr}.pos-subtitle{font-size:20px;margin-top:40px}.pos-cta .btn{width:100%}}
 @media(min-width:701px) and (max-width:1240px){.main-nav a[href="#network"]{display:none}}
+
+/* Login hint for KARAJA POS */
+.login-hint{display:inline-block;margin:10px auto 0;padding:8px 14px;border-radius:10px;background:#eaf7fd;border:1px solid #cfe6f2;color:#0b5f8f;font-size:12.5px;font-weight:700;line-height:1.8}
+.login-hint code{direction:ltr;unicode-bidi:embed;background:#fff;border:1px solid #cfe6f2;border-radius:6px;padding:0 6px;font-family:Consolas,monospace;font-size:12.5px;color:#075b91}
+.login-hint.on-dark{background:#ffffff1a;border-color:#ffffff33;color:#fff;margin:4px 0 0;text-align:center}
+.login-hint.on-dark code{background:#ffffff26;border-color:#ffffff40;color:#fff}
+.pos-cta .login-hint{flex-basis:auto}

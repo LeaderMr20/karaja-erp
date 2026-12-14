@@ -68,6 +68,7 @@ window.KARAJA_I18N = {
     posMore: "Restaurant page & FAQ (Arabic)",
     posNote: "Free 14-day trial, then activate with a code · For Windows · Version 1.2.0 · 82 MB · Runs on one device · QR-code invoice (Phase 1)",
     q7: "<summary>Is there a program made for restaurants and cafés? <span>＋</span></summary><p>Yes — KARAJA POS: touch selling, dine-in/takeaway/delivery with table numbers, kitchen printing, customers and loyalty points, staff and salaries, plus accounts and day closing. It runs on one device and issues a QR-code invoice per Phase 1 requirements. The trial is free for 14 days; after that the program asks for an activation code — send us the device number shown in the program on WhatsApp and we will send you the code. Your data stays on your computer.</p>",
+    posLogin: "🔑 Login after installing: username <code>admin</code> · password <code>admin123</code>",
     navNetwork: "Network edition",
     tryTitle: "Try it free now",
     trySub: "Download for Windows",
