@@ -420,3 +420,7 @@ a.sector-card:not(.sector-cta):hover::after{color:var(--blue)}
 .login-hint.on-dark{background:#ffffff1a;border-color:#ffffff33;color:#fff;margin:4px 0 0;text-align:center}
 .login-hint.on-dark code{background:#ffffff26;border-color:#ffffff40;color:#fff}
 .pos-cta .login-hint{flex-basis:auto}
+
+/* New in 1.2.0 (inside the blue network section) */
+.nw-grid{grid-template-columns:repeat(3,1fr);margin-bottom:10px}
+@media(max-width:900px){.nw-grid{grid-template-columns:1fr}}
