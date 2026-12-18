@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leadermr20.github.io/karaja-erp/sitemap.xml
